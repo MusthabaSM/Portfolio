@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Caveat, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import ThemeProvider from "@/components/ThemeProvider";
 import BackgroundDecorations from "@/components/BackgroundDecorations";
-import SpaceBackground from "@/components/SpaceBackground";
+import CursorOrb from "@/components/ui/cursor-orb";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -17,10 +17,17 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+const caveat = Caveat({
+  variable: "--font-caveat",
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  display: "swap",
+});
+
 const siteUrl = "https://musthaba.tech";
 const siteTitle = "Mohamed Musthaba S M | Software Developer";
 const siteDescription =
-  "Explore the portfolio of Mohamed Musthaba S M, showcasing software development projects, technical skills, and interests in web development, AI/ML, and Web3.";
+  "Portfolio of Mohamed Musthaba S M, a Software Developer specializing in Full-Stack Web Development, Applied AI/ML, and Web3 systems.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -37,14 +44,15 @@ export const metadata: Metadata = {
     "Mohamed Musthaba S M",
     "Musthaba",
     "Software Developer",
-    "Web Developer",
-    "Full Stack Development",
-    "AI/ML",
+    "Full-Stack Developer",
+    "Applied AI",
+    "Machine Learning",
+    "Explainable AI",
     "Web3",
-    "Portfolio",
     "Next.js",
     "React",
     "TypeScript",
+    "Portfolio",
   ],
   alternates: {
     canonical: "/",
@@ -70,10 +78,10 @@ export const metadata: Metadata = {
     siteName: "Mohamed Musthaba S M",
     images: [
       {
-        url: "/profile2_nobg.png",
-        width: 800,
-        height: 800,
-        alt: "Mohamed Musthaba S M - Software Developer",
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Mohamed Musthaba S M — Software Developer Portfolio",
       },
     ],
   },
@@ -81,7 +89,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
-    images: ["/profile2_nobg.png"],
+    images: ["/og-image.png"],
   },
   icons: {
     icon: "/favicon.ico",
@@ -97,27 +105,36 @@ const jsonLd = {
       name: "Mohamed Musthaba S M",
       alternateName: ["Musthaba", "Mohamed Musthaba"],
       jobTitle: "Software Developer",
-      description: "Software Developer specializing in web development, AI/ML, and Web3.",
+      description:
+        "Software Developer focused on Full-Stack Development, Applied AI/ML, and Web3 applications.",
       url: siteUrl,
-      image: `${siteUrl}/profile2_nobg.png`,
+      image: `${siteUrl}/profile2_nobg.webp`,
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Sona College of Technology",
+      },
       sameAs: [
         "https://github.com/MusthabaSM",
         "https://linkedin.com/in/mohamed-musthaba",
       ],
       knowsAbout: [
         "Software Development",
-        "Web Development",
-        "Full Stack Development",
-        "Artificial Intelligence",
+        "Full-Stack Development",
+        "Applied AI",
         "Machine Learning",
         "Explainable AI",
         "Web3",
-        "Blockchain",
+        "Blockchain Development",
         "Java",
         "Python",
         "TypeScript",
-        "Next.js",
+        "JavaScript",
+        "SQL",
+        "Solidity",
         "React",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
       ],
     },
     {
@@ -150,6 +167,8 @@ const jsonLd = {
   ],
 };
 
+const INITIAL_SCROLL_RESET_SCRIPT = `(function(){try{if("scrollRestoration"in window.history){window.history.scrollRestoration="manual";}var e=window.performance&&window.performance.getEntriesByType?window.performance.getEntriesByType("navigation"):[];var t=e&&e.length>0?e[0].type:"";var r=t==="reload"||(!t&&window.performance&&window.performance.navigation&&window.performance.navigation.type===1);var h=window.location.hash;if(r&&h){window.history.replaceState(null,"",window.location.pathname+window.location.search);h="";}if(r||!h||h==="#top"){window.scrollTo(0,0);}}catch(err){}})();`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -159,19 +178,34 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable}`}
+      className={`${geistSans.variable} ${geistMono.variable} ${caveat.variable}`}
     >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: INITIAL_SCROLL_RESET_SCRIPT,
+          }}
+        />
+      </head>
       <body>
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-full focus:bg-blue-600 focus:text-white focus:text-sm focus:font-semibold focus:shadow-lg focus:outline-none"
+        >
+          Skip to main content
+        </a>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(jsonLd),
           }}
         />
-        <div className="bg-grid" />
+        <div className="bg-grid" aria-hidden="true" />
         <BackgroundDecorations />
-        <SpaceBackground />
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          {children}
+          <CursorOrb />
+        </ThemeProvider>
       </body>
     </html>
   );

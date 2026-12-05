@@ -1,24 +1,28 @@
 import Navbar from "@/components/Navbar";
+import IrisIntro from "@/components/ui/iris-intro";
 import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
+import Skills from "@/components/Skills";
+import Journey from "@/components/Journey";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
     <>
-     <Navbar />
-
-<Hero />
-      <div className="max-sm:-mt-[30vh] relative z-30">
-        <Projects />
-        <Skills />
-        <About />
-        <Contact />
-        <Footer />
-      </div>
+      <Navbar />
+      <main id="main-content" tabIndex={-1} className="outline-none">
+        <IrisIntro length={1}>
+          <Hero />
+        </IrisIntro>
+        <div className="relative z-20">
+          <Projects />
+          <Skills />
+          <Journey />
+          <Contact />
+        </div>
+      </main>
+      <Footer />
     </>
   );
 }

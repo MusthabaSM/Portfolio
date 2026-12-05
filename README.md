@@ -2,9 +2,9 @@
 
 A premium 2.5D developer portfolio showcasing my software development, AI/ML, blockchain, and full-stack projects.
 
-## 🌐 Live Demo
+## 🌐 Live Website
 
-**Website:** https://musthaba-portfolio.vercel.app
+**Website:** https://musthaba.tech
 
 ## Tech Stack
 

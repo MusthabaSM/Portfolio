@@ -1,0 +1,2300 @@
+{
+  "version": 2,
+  "hashAlgorithm": "sha256",
+  "generatedAt": "2026-12-04T10:52:54.856Z",
+  "voiceReferenceId": "reference_B_clean",
+  "voicePromptSha256": "3142751e3e403c62f7a96f8ae1f4a9913535092525329543687976200a5f9d9e",
+  "modelPackageVersion": "4.0.1",
+  "modelConfig": {
+    "packageVersion": "4.0.1",
+    "modelLoader": "TTSModel.load_model",
+    "lsdDecodeSteps": "default",
+    "temperature": "default"
+  },
+  "pronunciationVersion": "v2.0.0",
+  "audioProcessingProfile": "highpass=f=65,afftdn=nr=6,loudnorm=I=-16:TP=-1.5:LRA=7:ar=24000:ac=1:b=64k",
+  "voiceProfileFingerprint": "d01d0dab4f24f04a8e8902266abe3fbe4f2813f39a289ba37b1d695aadb6791f",
+  "totalEntries": 325,
+  "entries": [
+    {
+      "id": "intro-assistant",
+      "category": "introduction",
+      "speechText": "I'm Moosthaba's portfolio assistant. How can I help?",
+      "hash": "b47d5f1c9c3b69363a12229ca516b4b716f348795bc8f25eff3d513a7e2f246e",
+      "audioFile": "intro-assistant-b47d5f1c9c.mp3",
+      "preview": true
+    },
+    {
+      "id": "intro-owner",
+      "category": "introduction",
+      "speechText": "Moosthaba is a software developer specializing in full-stack systems, applied A I, and Web3.",
+      "hash": "de64c91ee2afe4221cb40a8e4c2f746df9986bed3854c490f96747d48ed0c31b",
+      "audioFile": "intro-owner-de64c91ee2.mp3"
+    },
+    {
+      "id": "nav-top",
+      "category": "navigation",
+      "speechText": "Back to top.",
+      "hash": "f1217fd5e2f4aea3d87fb724a16582ff5203c09d466953d8c5fa978a94decdb7",
+      "audioFile": "nav-top-f1217fd5e2.mp3"
+    },
+    {
+      "id": "nav-hero",
+      "category": "navigation",
+      "speechText": "Here's the introduction.",
+      "hash": "95959c3f32c69bbdfb854665fa2574d87461bc9ea223382785d18af1cd6f9c69",
+      "audioFile": "nav-hero-95959c3f32.mp3"
+    },
+    {
+      "id": "nav-resume-download",
+      "category": "navigation",
+      "speechText": "Here's his C V.",
+      "hash": "c53029a3e478e00cb805c6b6835a3ad499e8a987dc52895e5f9b8c498f34d231",
+      "audioFile": "nav-resume-download-c53029a3e4.mp3"
+    },
+    {
+      "id": "nav-projects",
+      "category": "navigation",
+      "speechText": "Showing his projects.",
+      "hash": "77b0b02e4ad72f72050077fee508e9767c30dd1224f80798bacd8e06c304e58b",
+      "audioFile": "nav-projects-77b0b02e4a.mp3"
+    },
+    {
+      "id": "nav-other-explorations",
+      "category": "navigation",
+      "speechText": "Showing other explorations.",
+      "hash": "f59e3f9fc813acc71ef1bf5973b63f20eff93011cf2a3839385d579a3c0febf4",
+      "audioFile": "nav-other-explorations-f59e3f9fc8.mp3"
+    },
+    {
+      "id": "nav-skills",
+      "category": "navigation",
+      "speechText": "Here are his skills.",
+      "hash": "b2cc1ca5665173a99ca93bc815d184d336cfebd056a7059c85f780b8161c9957",
+      "audioFile": "nav-skills-b2cc1ca566.mp3"
+    },
+    {
+      "id": "nav-about",
+      "category": "navigation",
+      "speechText": "Here's the About section.",
+      "hash": "c171c82b1ed5f456c3b674741155303de8ec9bb7875e11ec6004ae07ada1776d",
+      "audioFile": "nav-about-c171c82b1e.mp3"
+    },
+    {
+      "id": "nav-about-bio",
+      "category": "navigation",
+      "speechText": "Here's his background.",
+      "hash": "649a8b8c9ae467126428d0d22f5b5f94041cbd2a869bbdd0bea69deacb059e03",
+      "audioFile": "nav-about-bio-649a8b8c9a.mp3"
+    },
+    {
+      "id": "nav-journey",
+      "category": "navigation",
+      "speechText": "Here's his journey.",
+      "hash": "acdf3dcc65d04ef1d2941c6f160d59c5896a22249dd74fff99d3c6dbaef07859",
+      "audioFile": "nav-journey-acdf3dcc65.mp3"
+    },
+    {
+      "id": "nav-experience",
+      "category": "navigation",
+      "speechText": "Showing his experience.",
+      "hash": "2eee213d2542818c44d74d34e3df76b354826d82d14b2d6c36b2aa2cf7b02d62",
+      "audioFile": "nav-experience-2eee213d25.mp3"
+    },
+    {
+      "id": "nav-research",
+      "category": "navigation",
+      "speechText": "Here's his research.",
+      "hash": "614320629e00639a7d35e6aa61a5af6433779667c8c289a6718d3caf34658fcf",
+      "audioFile": "nav-research-614320629e.mp3"
+    },
+    {
+      "id": "nav-education",
+      "category": "navigation",
+      "speechText": "Here's his education.",
+      "hash": "95804ebe0531439d5aa14872bcfdb8c3aa501591c7d42034c7d5a2bfcfc2c320",
+      "audioFile": "nav-education-95804ebe05.mp3"
+    },
+    {
+      "id": "nav-certifications",
+      "category": "navigation",
+      "speechText": "Showing his certifications.",
+      "hash": "0091d7f5360413c951dc158652d906b046650b1821d41428bbc6fef42ec437e0",
+      "audioFile": "nav-certifications-0091d7f536.mp3"
+    },
+    {
+      "id": "nav-contact",
+      "category": "navigation",
+      "speechText": "Here's how to reach him.",
+      "hash": "994ea62908123e8e81c59a203ae92d90eca1552fd8ba78812599c24ae6de46c8",
+      "audioFile": "nav-contact-994ea62908.mp3"
+    },
+    {
+      "id": "nav-contact-email",
+      "category": "navigation",
+      "speechText": "His email is s m moosthaba zero four at gmail dot com.",
+      "hash": "5b38cba74126cd9ebaec0aea146998ef8bae1842c3a6c24459b18c21ce8f1893",
+      "audioFile": "nav-contact-email-5b38cba741.mp3"
+    },
+    {
+      "id": "nav-contact-github",
+      "category": "navigation",
+      "speechText": "Here's his GitHub.",
+      "hash": "62a2cec736ede8a2244f9cb2c501810cf57771bd25721303aabc37df0b19613a",
+      "audioFile": "nav-contact-github-62a2cec736.mp3"
+    },
+    {
+      "id": "nav-contact-linkedin",
+      "category": "navigation",
+      "speechText": "Here's his LinkedIn.",
+      "hash": "8cbc73ccc1b03d1092a6195da4a69b24f862bd4c3ce38985b1489c01f5637b08",
+      "audioFile": "nav-contact-linkedin-8cbc73ccc1.mp3"
+    },
+    {
+      "id": "nav-loan-approval",
+      "category": "navigation",
+      "speechText": "Showing the Loan Approval System.",
+      "hash": "185f40d13ae406a84610abf4713d3e07a33b8ccc677382ac513cf20b3543f122",
+      "audioFile": "nav-loan-approval-185f40d13a.mp3"
+    },
+    {
+      "id": "nav-decentralized-voting",
+      "category": "navigation",
+      "speechText": "Showing the Decentralized Voting System.",
+      "hash": "f995a93f88bbcd525d375f4cc198985c483188aa77c74071100a9ddb34469372",
+      "audioFile": "nav-decentralized-voting-f995a93f88.mp3"
+    },
+    {
+      "id": "nav-technical-debt-predictor",
+      "category": "navigation",
+      "speechText": "Showing the Technical Debt Predictor.",
+      "hash": "31b2da827e1cec5b19458c0e074026a4a91275b57c18e5aa574a4bdf25db4297",
+      "audioFile": "nav-technical-debt-predictor-31b2da827e.mp3"
+    },
+    {
+      "id": "nav-voice-delivery-navigation",
+      "category": "navigation",
+      "speechText": "Showing DeliveryVoice.",
+      "hash": "4a0634e76af53d86d298343d015c71041afcf126ba7d6db3db4cf534f5b8eea3",
+      "audioFile": "nav-voice-delivery-navigation-4a0634e76a.mp3"
+    },
+    {
+      "id": "nav-programming-languages",
+      "category": "navigation",
+      "speechText": "Showing programming languages.",
+      "hash": "240f4039587d2aabcbe18623ac674df80e52fe1d7a8f4b172121ea4405b43b5c",
+      "audioFile": "nav-programming-languages-240f403958.mp3"
+    },
+    {
+      "id": "nav-frontend-development",
+      "category": "navigation",
+      "speechText": "Showing frontend technologies.",
+      "hash": "9eb508e36e93204f8fd084740d5989bd76c4f2662d4be2a1aa0818e8afea3982",
+      "audioFile": "nav-frontend-development-9eb508e36e.mp3"
+    },
+    {
+      "id": "nav-backend-development",
+      "category": "navigation",
+      "speechText": "Showing backend technologies.",
+      "hash": "e5ddb620f7b5bb33c2bfbf203843520eaa9d2e0927956595689d4b411fd75f29",
+      "audioFile": "nav-backend-development-e5ddb620f7.mp3"
+    },
+    {
+      "id": "nav-databases",
+      "category": "navigation",
+      "speechText": "Showing databases and storage.",
+      "hash": "e37dc67106f29a1001ff0f50f7074f7a258d7356989fda3e56cedc54babe7e95",
+      "audioFile": "nav-databases-e37dc67106.mp3"
+    },
+    {
+      "id": "nav-ai-machine-learning",
+      "category": "navigation",
+      "speechText": "Showing A I and M L skills.",
+      "hash": "9cf89ae2bff428df389c0578dcc8155f143d281b5bd3dc6217f8684f8f1729c1",
+      "audioFile": "nav-ai-machine-learning-9cf89ae2bf.mp3"
+    },
+    {
+      "id": "nav-developer-tools",
+      "category": "navigation",
+      "speechText": "Showing Web3 and dev tools.",
+      "hash": "f1472dd1fb2104ab056609a63e2b6bd269426218a2c703372eaaa50cbd507188",
+      "audioFile": "nav-developer-tools-f1472dd1fb.mp3"
+    },
+    {
+      "id": "nav-skill-java",
+      "category": "navigation",
+      "speechText": "Yes, he works with Java.",
+      "hash": "4c3b10ac23cdf952eef75aec2bd4083fb22ccadb9939528a66e98a434a3cbec8",
+      "audioFile": "nav-skill-java-4c3b10ac23.mp3"
+    },
+    {
+      "id": "nav-skill-python",
+      "category": "navigation",
+      "speechText": "Yes, he works with Python.",
+      "hash": "ce50c1f7f29275ccc1eb0c1012557fa87b05ac67edc13966e3182e1971537466",
+      "audioFile": "nav-skill-python-ce50c1f7f2.mp3"
+    },
+    {
+      "id": "nav-skill-typescript",
+      "category": "navigation",
+      "speechText": "Yes, he works with TypeScript.",
+      "hash": "c268d245f173606ee784253fe903ea59063d9263728e2c1682a6f18bc96842be",
+      "audioFile": "nav-skill-typescript-c268d245f1.mp3"
+    },
+    {
+      "id": "nav-skill-javascript",
+      "category": "navigation",
+      "speechText": "Yes, he works with JavaScript.",
+      "hash": "300506f13f05fb4c636eae33944edabce53e82870a5edc0ac6f7cc6f62b51196",
+      "audioFile": "nav-skill-javascript-300506f13f.mp3"
+    },
+    {
+      "id": "nav-skill-sql",
+      "category": "navigation",
+      "speechText": "Yes, he works with S Q L.",
+      "hash": "c6d18575e46769c71939c96ede4b6c00844ece877574878e481487a69ebf7f70",
+      "audioFile": "nav-skill-sql-c6d18575e4.mp3"
+    },
+    {
+      "id": "nav-skill-solidity",
+      "category": "navigation",
+      "speechText": "Yes, he works with Solidity.",
+      "hash": "a9fd86b731e58b84b975d98def161132809faf60301988860a63419790ab7cdf",
+      "audioFile": "nav-skill-solidity-a9fd86b731.mp3"
+    },
+    {
+      "id": "nav-skill-react",
+      "category": "navigation",
+      "speechText": "Yes, he works with React.",
+      "hash": "81535b6481defffe6f805cb4782e9bc5e38dabd54f103f70b84a35d5e517512a",
+      "audioFile": "nav-skill-react-81535b6481.mp3"
+    },
+    {
+      "id": "nav-skill-nextjs",
+      "category": "navigation",
+      "speechText": "Yes, he works with Next J S.",
+      "hash": "4363d07c7ca5d43b8ab7c34a9d80365e2f183efc9e14247d341f731611fa175a",
+      "audioFile": "nav-skill-nextjs-4363d07c7c.mp3"
+    },
+    {
+      "id": "nav-skill-html",
+      "category": "navigation",
+      "speechText": "Yes, he works with H T M L.",
+      "hash": "2231326472e79e04466cadb5a26ac82aab62bdb8fe5fbdf32cbd4bd80c4f7e30",
+      "audioFile": "nav-skill-html-2231326472.mp3"
+    },
+    {
+      "id": "nav-skill-css",
+      "category": "navigation",
+      "speechText": "Yes, he works with C S S.",
+      "hash": "613978e533e2981ffa0ee9a0a93a9059239c265fee2ffccb8c6c722ebe753872",
+      "audioFile": "nav-skill-css-613978e533.mp3"
+    },
+    {
+      "id": "nav-skill-tailwind-css",
+      "category": "navigation",
+      "speechText": "Yes, he works with Tailwind C S S.",
+      "hash": "0b8250e3b3637c7600e582a04bea93d4aadb1aeb38af0582858810711f7ddd46",
+      "audioFile": "nav-skill-tailwind-css-0b8250e3b3.mp3"
+    },
+    {
+      "id": "nav-skill-nodejs",
+      "category": "navigation",
+      "speechText": "Yes, he works with Node J S.",
+      "hash": "60f5218b20b9cc953387c0157ae8eaad0a9a409dad8c8beeb858332bcc080daa",
+      "audioFile": "nav-skill-nodejs-60f5218b20.mp3"
+    },
+    {
+      "id": "nav-skill-rest-apis",
+      "category": "navigation",
+      "speechText": "Yes, he works with REST A P I's.",
+      "hash": "07822e1620fa1a1d8710cdfec9dac4ff3e52835382aa813ebb5567532d329cf4",
+      "audioFile": "nav-skill-rest-apis-07822e1620.mp3"
+    },
+    {
+      "id": "nav-skill-fastapi",
+      "category": "navigation",
+      "speechText": "Yes, he works with Fast A P I.",
+      "hash": "3e1247b73f8355fb21e8b812449c2d3ba7f6efca3b87026aef014f8456f623e2",
+      "audioFile": "nav-skill-fastapi-3e1247b73f.mp3"
+    },
+    {
+      "id": "nav-skill-spring-boot",
+      "category": "navigation",
+      "speechText": "Yes, he works with Spring Boot.",
+      "hash": "e560e312974eefaea324226e02b8fcbd754aeba83172f9d10b92fc8f7b8c14ea",
+      "audioFile": "nav-skill-spring-boot-e560e31297.mp3"
+    },
+    {
+      "id": "nav-skill-postgresql",
+      "category": "navigation",
+      "speechText": "Yes, he works with Postgres Q L.",
+      "hash": "cf639b2df17a34014afb852dfcef010b5e6888130aa47dd1d2fa814bcde2cc9c",
+      "audioFile": "nav-skill-postgresql-cf639b2df1.mp3"
+    },
+    {
+      "id": "nav-skill-mysql",
+      "category": "navigation",
+      "speechText": "Yes, he works with My S Q L.",
+      "hash": "2ab4c084fb017239e6959a806d10e49852b373dbcf05ad47fc54e9a1802d8b63",
+      "audioFile": "nav-skill-mysql-2ab4c084fb.mp3"
+    },
+    {
+      "id": "nav-skill-redis",
+      "category": "navigation",
+      "speechText": "Yes, he works with Redis.",
+      "hash": "d1920bdd08793fe0a2894d867bc899ecf0c98bf0ebecf01b0f949daacecbb217",
+      "audioFile": "nav-skill-redis-d1920bdd08.mp3"
+    },
+    {
+      "id": "nav-skill-mongodb",
+      "category": "navigation",
+      "speechText": "Yes, he works with MongoDB.",
+      "hash": "5b2ea38efce393ff7aa410fd861479dab2bedf1157ed797ca7fd9d511ac2eb17",
+      "audioFile": "nav-skill-mongodb-5b2ea38efc.mp3"
+    },
+    {
+      "id": "nav-skill-machine-learning",
+      "category": "navigation",
+      "speechText": "Yes, he works with Machine Learning.",
+      "hash": "14ac00f6b69964a0fcecb75c4c1ee85f18c96dc919017620df4cb53c7da9aaa0",
+      "audioFile": "nav-skill-machine-learning-14ac00f6b6.mp3"
+    },
+    {
+      "id": "nav-skill-explainable-ai",
+      "category": "navigation",
+      "speechText": "Yes, he works with Explainable A I.",
+      "hash": "60a32484bdf41211d06d74b6dd19ad6e30dd566ec8bb5dbef0b17f22504a60bb",
+      "audioFile": "nav-skill-explainable-ai-60a32484bd.mp3"
+    },
+    {
+      "id": "nav-skill-scikit-learn",
+      "category": "navigation",
+      "speechText": "Yes, he works with Scikit-Learn.",
+      "hash": "9692b305338328f529e447d7c30f4ee7591b109fd11dc05c3ea5d629d801f3b6",
+      "audioFile": "nav-skill-scikit-learn-9692b30533.mp3"
+    },
+    {
+      "id": "nav-skill-blockchain-development",
+      "category": "navigation",
+      "speechText": "Yes, he works with Blockchain Development.",
+      "hash": "30ec0cfc2cceacfcb0b0fb9c2c675a85ff493566ddaabd6780aefd74b712da53",
+      "audioFile": "nav-skill-blockchain-development-30ec0cfc2c.mp3"
+    },
+    {
+      "id": "nav-skill-git-github",
+      "category": "navigation",
+      "speechText": "Yes, he works with Git and GitHub.",
+      "hash": "d45ba72b7d67f7e149c02f1ea54b4e45d7ea50f70d3d9b9f444c8df06416e719",
+      "audioFile": "nav-skill-git-github-d45ba72b7d.mp3"
+    },
+    {
+      "id": "nav-skill-docker",
+      "category": "navigation",
+      "speechText": "Yes, he works with Docker.",
+      "hash": "add2b33fde46c68100792dc30e2c4af1663d902a1cd2ca49865e938e5738a952",
+      "audioFile": "nav-skill-docker-add2b33fde.mp3"
+    },
+    {
+      "id": "nav-internship",
+      "category": "navigation",
+      "speechText": "Showing his Innoknowex internship.",
+      "hash": "432f74daf7cd031b7c87051b5171b0d146220fcb59cf8f9d7de1959ce65ca97b",
+      "audioFile": "nav-internship-432f74daf7.mp3"
+    },
+    {
+      "id": "nav-ieee-publication",
+      "category": "navigation",
+      "speechText": "Showing his I triple E paper.",
+      "hash": "70248ec0b162b4fa34b5ca7e4df266684d1ccabf0b54f43e84423fad57a4771d",
+      "audioFile": "nav-ieee-publication-70248ec0b1.mp3"
+    },
+    {
+      "id": "nav-btech",
+      "category": "navigation",
+      "speechText": "Showing his B Tech education.",
+      "hash": "87dd66a3c0b2aa085aec28fc14b8ae255b982e0d4311e145d4f013a6c77a4456",
+      "audioFile": "nav-btech-87dd66a3c0.mp3"
+    },
+    {
+      "id": "nav-meta-certificate",
+      "category": "navigation",
+      "speechText": "Showing his Meta certificate.",
+      "hash": "48bb6329c37c68f0d1dcb2b61c9047eb909d04962c1f7dd80269996a149a2dbd",
+      "audioFile": "nav-meta-certificate-48bb6329c3.mp3"
+    },
+    {
+      "id": "nav-hackerrank-certificate",
+      "category": "navigation",
+      "speechText": "Showing his HackerRank certification.",
+      "hash": "b78ccd8572c29a132a0a6829e51691261cea05a55f955983a1ed7fb9a6424573",
+      "audioFile": "nav-hackerrank-certificate-b78ccd8572.mp3"
+    },
+    {
+      "id": "nav-forage-simulation",
+      "category": "navigation",
+      "speechText": "Showing the Walmart simulation.",
+      "hash": "1170ebc0aada42aa53881c331452b6d053fd46f3fc13111b017f6480098b9baf",
+      "audioFile": "nav-forage-simulation-1170ebc0aa.mp3"
+    },
+    {
+      "id": "nav-no-prev",
+      "category": "navigation",
+      "speechText": "No previous destination yet.",
+      "hash": "9aaf2a9cff8dd75f18929b62fe92b4d7e833a6cbc95197030ef6e372c80a10da",
+      "audioFile": "nav-no-prev-9aaf2a9cff.mp3"
+    },
+    {
+      "id": "nav-which-parent",
+      "category": "navigation",
+      "speechText": "Which section should I open?",
+      "hash": "327bc341708ef4d101a501c2e7ed8aaf6e3526e0ef49d2a7e86b1b7b6bac8dc8",
+      "audioFile": "nav-which-parent-327bc34170.mp3"
+    },
+    {
+      "id": "nav-next-what",
+      "category": "navigation",
+      "speechText": "Say next project or certificate.",
+      "hash": "c36564829c95d2544a1a032b69f4d8f1da7ed950609dbcd39d5a001abdebfeda",
+      "audioFile": "nav-next-what-c36564829c.mp3"
+    },
+    {
+      "id": "nav-prev-what",
+      "category": "navigation",
+      "speechText": "Say previous project or certificate.",
+      "hash": "34a19373619e8def217015af93656a49a36c58fa8f62bb8f8e350b234de44806",
+      "audioFile": "nav-prev-what-34a1937361.mp3"
+    },
+    {
+      "id": "nav-pick-section",
+      "category": "navigation",
+      "speechText": "Projects, skills, or certifications?",
+      "hash": "28fcab4c06b48180004f3338610e425730338f5c3cde793f456c903185220fba",
+      "audioFile": "nav-pick-section-28fcab4c06.mp3"
+    },
+    {
+      "id": "nav-first-project",
+      "category": "navigation",
+      "speechText": "Already at the first project.",
+      "hash": "bcaf024197899c16f95bf7c4068f5cb29cf82eb2611aba2410de9de140c9b120",
+      "audioFile": "nav-first-project-bcaf024197.mp3"
+    },
+    {
+      "id": "nav-last-project",
+      "category": "navigation",
+      "speechText": "Already at the last project.",
+      "hash": "8282a8c349cd6c629afd8e2e07fc6b7f0dbab30c06ca7e72a2781b489b1db95c",
+      "audioFile": "nav-last-project-8282a8c349.mp3"
+    },
+    {
+      "id": "nav-first-certificate",
+      "category": "navigation",
+      "speechText": "Already at the first certificate.",
+      "hash": "80e47f59bad814e0362149efc23738228eb879d4b62f139575f04b5aed5a6d73",
+      "audioFile": "nav-first-certificate-80e47f59ba.mp3"
+    },
+    {
+      "id": "nav-last-certificate",
+      "category": "navigation",
+      "speechText": "Already at the last certificate.",
+      "hash": "fc80820e84f7cc0c9e1ad4cfa89a89c81383687eb0c1bd845c2628492852cbd4",
+      "audioFile": "nav-last-certificate-fc80820e84.mp3"
+    },
+    {
+      "id": "nav-first-skill-category",
+      "category": "navigation",
+      "speechText": "Already at the first skill category.",
+      "hash": "dba25a9426a6bb5613c4c14a04bbfe9dd178f8030b91d2732fb56ac58bf3c8b5",
+      "audioFile": "nav-first-skill-category-dba25a9426.mp3"
+    },
+    {
+      "id": "nav-last-skill-category",
+      "category": "navigation",
+      "speechText": "Already at the last skill category.",
+      "hash": "44a828aa59b00dc04a38689f5e021b6836677bd763e59e818f5da2cacb37a59b",
+      "audioFile": "nav-last-skill-category-44a828aa59.mp3"
+    },
+    {
+      "id": "nav-first-journey-entry",
+      "category": "navigation",
+      "speechText": "Already at the first journey entry.",
+      "hash": "01e7a8888bc7703547433d989b3367fc39bcb640a3786ee3c7d95e97c1200ac9",
+      "audioFile": "nav-first-journey-entry-01e7a8888b.mp3"
+    },
+    {
+      "id": "nav-last-journey-entry",
+      "category": "navigation",
+      "speechText": "Already at the last journey entry.",
+      "hash": "97af976749bf8b5dad37c37986e0bf4d0ffa246e7c06eb36a96e5b7b11d67d3c",
+      "audioFile": "nav-last-journey-entry-97af976749.mp3"
+    },
+    {
+      "id": "nav-first-contact-option",
+      "category": "navigation",
+      "speechText": "Already at the first contact option.",
+      "hash": "3ec1f94a1ed2ab3516bf91a40e06f292bf04241f0760e6501992f5d0089d6f8d",
+      "audioFile": "nav-first-contact-option-3ec1f94a1e.mp3"
+    },
+    {
+      "id": "nav-last-contact-option",
+      "category": "navigation",
+      "speechText": "Already at the last contact option.",
+      "hash": "0381fc2d1df189d64b4590a0f42924c72949cc81b57432c8bee40431962e54b6",
+      "audioFile": "nav-last-contact-option-0381fc2d1d.mp3"
+    },
+    {
+      "id": "contact-card-flip",
+      "category": "navigation",
+      "speechText": "Flipping the contact card.",
+      "hash": "cd1191f39c29a34603c1d8c8aaeda2d766d2f3cce767aeda017600185f7d5ce8",
+      "audioFile": "contact-card-flip-cd1191f39c.mp3"
+    },
+    {
+      "id": "contact-card-front",
+      "category": "navigation",
+      "speechText": "Showing the front of the card.",
+      "hash": "22aa7a30f218d1ef665dece87c33c7124491eb2f6c49e98aae2a6e24b56350cc",
+      "audioFile": "contact-card-front-22aa7a30f2.mp3"
+    },
+    {
+      "id": "contact-card-back",
+      "category": "navigation",
+      "speechText": "Showing card links and C V.",
+      "hash": "6e5af867551c0a10d54e0f0bb41ebfca39ba09ca65941f904cf3cb246587dd01",
+      "audioFile": "contact-card-back-6e5af86755.mp3"
+    },
+    {
+      "id": "topic-assistant-identity-followup-1",
+      "category": "knowledge",
+      "speechText": "Ask me about his projects, technical skills, education, experience, or navigate anywhere on the site.",
+      "hash": "f539a00da74d72639947f67ca99b1a302a961dc799a94bf932e5f7fb554dabce",
+      "audioFile": "topic-assistant-identity-followup-1-f539a00da7.mp3"
+    },
+    {
+      "id": "topic-assistant-identity-followup-2",
+      "category": "knowledge",
+      "speechText": "That's the summary for Portfolio Assistant.",
+      "hash": "b717972322580324e04d42bf93793e15c2c98f5ef4f92d7b4d1dbba3e2d00199",
+      "audioFile": "topic-assistant-identity-followup-2-b717972322.mp3"
+    },
+    {
+      "id": "topic-musthaba-identity-technologies",
+      "category": "knowledge",
+      "speechText": "Moosthaba works with Java, Python, TypeScript, React, Next J S, Node J S, Postgres Q L, Machine Learning, and Solidity.",
+      "hash": "8e32d42bdf2a54d7370b6f806c24c90a8d0af53443da7e17dbf44c8305b92f22",
+      "audioFile": "topic-musthaba-identity-technologies-8e32d42bdf.mp3"
+    },
+    {
+      "id": "topic-musthaba-identity-followup-1",
+      "category": "knowledge",
+      "speechText": "He graduated in B Tech I T in twenty twenty-six, interned at Innoknowex, and presented Explainable A I research at I triple E I C P C S N twenty twenty-six.",
+      "hash": "06c86b914957663f0972ab2ab89236373c994ca7ba6ae99388a4c39013eb717f",
+      "audioFile": "topic-musthaba-identity-followup-1-06c86b9149.mp3"
+    },
+    {
+      "id": "topic-musthaba-identity-followup-2",
+      "category": "knowledge",
+      "speechText": "He builds with Java, Python, TypeScript, React, Next J S, Node J S, Postgres Q L, Machine Learning, and Solidity.",
+      "hash": "a4da882319b00d9878a3934fb11481dec1e68f9d2508b00fd18c564d033d217c",
+      "audioFile": "topic-musthaba-identity-followup-2-a4da882319.mp3"
+    },
+    {
+      "id": "topic-musthaba-identity-followup-3",
+      "category": "knowledge",
+      "speechText": "That's the summary for Mohamed Moosthaba S M.",
+      "hash": "91d9ab0753452b85839ab4ac0e41a092bd499e4c31899267c7b4f0677c179b62",
+      "audioFile": "topic-musthaba-identity-followup-3-91d9ab0753.mp3"
+    },
+    {
+      "id": "topic-education-cgpa-summarize",
+      "category": "knowledge",
+      "speechText": "His exact C G P A isn't listed on the portfolio, though he graduated with First Class.",
+      "hash": "f68cb66be42aea4e48dacf593756e8e7404da9bff4baa1b42533cda576225dbf",
+      "audioFile": "topic-education-cgpa-summarize-f68cb66be4.mp3"
+    },
+    {
+      "id": "topic-education-cgpa-followup-1",
+      "category": "knowledge",
+      "speechText": "He earned his B Tech in I T from Sona College of Technology in May twenty twenty-six.",
+      "hash": "d80c2a101e6d6ebe6c6d68ba6a601aa2f902cd311782fc12df3b3eadae85af4a",
+      "audioFile": "topic-education-cgpa-followup-1-d80c2a101e.mp3"
+    },
+    {
+      "id": "topic-education-cgpa-followup-2",
+      "category": "knowledge",
+      "speechText": "That's the summary for Academic C G P A.",
+      "hash": "a21bbc8954c68c99e8ba86e1d3606e8f7cf8f3e8efd46d1bd68afd644991f98a",
+      "audioFile": "topic-education-cgpa-followup-2-a21bbc8954.mp3"
+    },
+    {
+      "id": "topic-projects-overview-summarize",
+      "category": "knowledge",
+      "speechText": "He built an Explainable A I loan system, an Ethereum voting app, a debt predictor, and DeliveryVoice.",
+      "hash": "32fdb7293265786047ff126693d492603238b767531675736092016c7098aa63",
+      "audioFile": "topic-projects-overview-summarize-32fdb72932.mp3"
+    },
+    {
+      "id": "topic-projects-overview-technologies",
+      "category": "knowledge",
+      "speechText": "No separate tech stack is listed there, though I can share his core skills.",
+      "hash": "b99b976e446792cffcfc515162b053953ee334b85ebbdad9e5ff03073c39e362",
+      "audioFile": "topic-projects-overview-technologies-b99b976e44.mp3"
+    },
+    {
+      "id": "topic-projects-overview-features",
+      "category": "knowledge",
+      "speechText": "It supports explainable A I Loan Approval System, decentralized Voting System, aI Technical Debt Predictor, and deliveryVoice hackathon prototype.",
+      "hash": "61624962dac951e8d0ec9d857c6910bc42951c2e97f25355e6efc8c84f2059c8",
+      "audioFile": "topic-projects-overview-features-61624962da.mp3"
+    },
+    {
+      "id": "topic-projects-overview-architecture",
+      "category": "knowledge",
+      "speechText": "There isn't an architecture workflow for Selected Projects.",
+      "hash": "8b7c68ce7febb1ac4f879359e75cf2b4e1a012cd96308654e077c1b7a0248e85",
+      "audioFile": "topic-projects-overview-architecture-8b7c68ce7f.mp3"
+    },
+    {
+      "id": "topic-projects-overview-implementation",
+      "category": "knowledge",
+      "speechText": "His projects combine Fast A P I, X G Boost, and Shap for financial scoring alongside Solidity contracts and Post G I S voice navigation.",
+      "hash": "5e32c21ed718d631589a485ff3cc87882ea0a4a4815371472908fbe42bb4179d",
+      "audioFile": "topic-projects-overview-implementation-5e32c21ed7.mp3"
+    },
+    {
+      "id": "topic-projects-overview-results",
+      "category": "knowledge",
+      "speechText": "No separate metrics are listed for Selected Projects.",
+      "hash": "437d6dc95f3eed1d0df7cac79661464630eba7431db18432b273a93abea25a90",
+      "audioFile": "topic-projects-overview-results-437d6dc95f.mp3"
+    },
+    {
+      "id": "topic-projects-overview-challenges",
+      "category": "knowledge",
+      "speechText": "No separate engineering challenges are listed for Selected Projects.",
+      "hash": "8e10547d01a3e45c72332df7d4006da988dcecd3e443fdd12cefe6e6ec074bf2",
+      "audioFile": "topic-projects-overview-challenges-8e10547d01.mp3"
+    },
+    {
+      "id": "topic-projects-overview-followup-3",
+      "category": "knowledge",
+      "speechText": "That's the summary for Selected Projects.",
+      "hash": "6ad18038ab1067ba46c4ad6c64194eb80eb077a24a511e8296125af07323a5df",
+      "audioFile": "topic-projects-overview-followup-3-6ad18038ab.mp3"
+    },
+    {
+      "id": "topic-skills-overview-summarize",
+      "category": "knowledge",
+      "speechText": "His core skills are Java, Python, React, Next J S, Node J S, Postgres Q L, and applied M L.",
+      "hash": "53bf85652ed6aa19eea70f6cc4feb66f95e3286b03d5168b9358a18a438a5385",
+      "audioFile": "topic-skills-overview-summarize-53bf85652e.mp3",
+      "preview": true
+    },
+    {
+      "id": "topic-skills-overview-technologies",
+      "category": "knowledge",
+      "speechText": "Technical Skills and Strengths uses Java, Python, TypeScript, JavaScript, S Q L, Solidity, React, Next J S, Node J S, Fast A P I, Spring Boot, Postgres Q L, and Docker.",
+      "hash": "b6c68f54d586256c8c0752fb2fdd2619a81bae5e95e67505ae2945684c26f883",
+      "audioFile": "topic-skills-overview-technologies-b6c68f54d5.mp3"
+    },
+    {
+      "id": "topic-skills-overview-followup-1",
+      "category": "knowledge",
+      "speechText": "He also uses TypeScript, REST A P I's, Fast A P I, Spring Boot, Redis, MongoDB, Solidity, Docker, and Git.",
+      "hash": "348c673766bff5e405519648e9b46551ae69dc99523c5dbd4b969de4ef8f6d0f",
+      "audioFile": "topic-skills-overview-followup-1-348c673766.mp3"
+    },
+    {
+      "id": "topic-skills-overview-followup-2",
+      "category": "knowledge",
+      "speechText": "Tools include Java, Python, TypeScript, JavaScript, S Q L, Solidity, React, Next J S, Node J S, Fast A P I, Spring Boot, Postgres Q L, and Docker.",
+      "hash": "9254d56b880c9aa2f2a6a8b08b3287117da6be691e8cab5d7f6dc0da4a0e9ec2",
+      "audioFile": "topic-skills-overview-followup-2-9254d56b88.mp3"
+    },
+    {
+      "id": "topic-skills-overview-followup-3",
+      "category": "knowledge",
+      "speechText": "That's the summary for Technical Skills and Strengths.",
+      "hash": "d96d8ea5da2cdb3addacb46ec77864807a53a99eb29046349e17929e444cedda",
+      "audioFile": "topic-skills-overview-followup-3-d96d8ea5da.mp3"
+    },
+    {
+      "id": "topic-certifications-overview-summarize",
+      "category": "knowledge",
+      "speechText": "He holds Meta Front-End and HackerRank certifications, a Walmart simulation, and an I triple E conference paper.",
+      "hash": "2b6339ea61a8a7a28af18787f0c3cfba535e5bc628ce2a1053af4f3fb161bf9b",
+      "audioFile": "topic-certifications-overview-summarize-2b6339ea61.mp3"
+    },
+    {
+      "id": "topic-certifications-overview-followup-1",
+      "category": "knowledge",
+      "speechText": "That's the summary for Certifications and Achievements.",
+      "hash": "77d3b5400d9a20c83f04d37e5480ab799696c3e41bd6ae5762d3d477aa00476f",
+      "audioFile": "topic-certifications-overview-followup-1-77d3b5400d.mp3"
+    },
+    {
+      "id": "topic-career-availability-summarize",
+      "category": "knowledge",
+      "speechText": "Yes, he's open to full-stack, backend, and applied A I engineering roles.",
+      "hash": "32487166678beaf91a08f0fb32d5bfb1b42370f2fb65716ecdf3f2d971338452",
+      "audioFile": "topic-career-availability-summarize-3248716667.mp3"
+    },
+    {
+      "id": "topic-career-availability-followup-1",
+      "category": "knowledge",
+      "speechText": "That's the summary for Work Availability.",
+      "hash": "ca145e8f3572c4efdd44fb5d1ba05361d1b994ceef9e94506b65e1c8e2b694d3",
+      "audioFile": "topic-career-availability-followup-1-ca145e8f35.mp3"
+    },
+    {
+      "id": "topic-hiring-fit-summarize",
+      "category": "knowledge",
+      "speechText": "He combines a First Class B Tech I T degree with Innoknowex internship experience, I triple E research, and full-stack projects.",
+      "hash": "1c2b05705a357745aaae350aa5053fae60f002e978f7a04bfc5dcdf0a983f892",
+      "audioFile": "topic-hiring-fit-summarize-1c2b05705a.mp3"
+    },
+    {
+      "id": "topic-hiring-fit-results",
+      "category": "knowledge",
+      "speechText": "Shipped React and Node J S features with tuned Postgres Q L queries at Innoknowex",
+      "hash": "3a07538a52b1509986d670ea53f20738c47982d89a36957039c5ca167ed2233a",
+      "audioFile": "topic-hiring-fit-results-3a07538a52.mp3"
+    },
+    {
+      "id": "topic-hiring-fit-followup-1",
+      "category": "knowledge",
+      "speechText": "His work spans React UIs, REST A P I's, Postgres Q L tuning, X G Boost pipelines, and Ethereum smart contracts.",
+      "hash": "3e653e14c760454c02c2007ac219b39e9ddac8bd424d65cfca062914dfbcb299",
+      "audioFile": "topic-hiring-fit-followup-1-3e653e14c7.mp3"
+    },
+    {
+      "id": "topic-hiring-fit-followup-3",
+      "category": "knowledge",
+      "speechText": "That's the summary for Why Consider Hiring Moosthaba.",
+      "hash": "bc339c47e6d3c9dc4984c10839af6400d5ff72f2b645aa877991bcb0d9027cf0",
+      "audioFile": "topic-hiring-fit-followup-3-bc339c47e6.mp3"
+    },
+    {
+      "id": "topic-contact-info-summarize",
+      "category": "knowledge",
+      "speechText": "Email him at s m moosthaba zero four at gmail dot com, or connect via GitHub and LinkedIn.",
+      "hash": "329e435f4dabc8ddf57802eaa2c64a668c864d5256ee462cfc597e7009312602",
+      "audioFile": "topic-contact-info-summarize-329e435f4d.mp3"
+    },
+    {
+      "id": "topic-contact-info-followup-1",
+      "category": "knowledge",
+      "speechText": "You can also copy his email or open his social profiles from the Contact section.",
+      "hash": "9443c5c74582edb5fed98fb20cf7362b2f3e16e60343b7c3118f7906299ff5a7",
+      "audioFile": "topic-contact-info-followup-1-9443c5c745.mp3"
+    },
+    {
+      "id": "topic-contact-info-followup-2",
+      "category": "knowledge",
+      "speechText": "That's the summary for Contact Information.",
+      "hash": "3ba3a550209738f28cefa34989a705166574cd4e80cf288a177a7f16ab857eda",
+      "audioFile": "topic-contact-info-followup-2-3ba3a55020.mp3"
+    },
+    {
+      "id": "topic-resume-info-summarize",
+      "category": "knowledge",
+      "speechText": "You can download his C V directly from the Hero section.",
+      "hash": "e500ababde300bda3b0ca39608f8cb1ee140e30e320f893ca98a37c85c76ffc7",
+      "audioFile": "topic-resume-info-summarize-e500ababde.mp3"
+    },
+    {
+      "id": "topic-resume-info-followup-1",
+      "category": "knowledge",
+      "speechText": "That's the summary for Resume / C V.",
+      "hash": "ac66701beef5278a9349e2db8b14a4b15e3611bbf401fc3ded945874ec8c9c00",
+      "audioFile": "topic-resume-info-followup-1-ac66701bee.mp3"
+    },
+    {
+      "id": "topic-loan-approval-summarize",
+      "category": "knowledge",
+      "speechText": "Applicant data goes through an X G Boost model, and Shap explains the lending decision behind Fast A P I and React.",
+      "hash": "7495ab20fb7d1231367eac1fa61d4098a2831eab17ab56516ee5a4edfc53fa43",
+      "audioFile": "topic-loan-approval-summarize-7495ab20fb.mp3"
+    },
+    {
+      "id": "topic-loan-approval-technologies",
+      "category": "knowledge",
+      "speechText": "Explainable A I Loan Approval System uses X G Boost, Shap, Fast A P I, and React.",
+      "hash": "52fd73cc09695bb161d4fecde581948639b5d39bf4ef05c4a19a09a6430c78d4",
+      "audioFile": "topic-loan-approval-technologies-52fd73cc09.mp3"
+    },
+    {
+      "id": "topic-loan-approval-features",
+      "category": "knowledge",
+      "speechText": "It supports real-time credit risk scoring, per-prediction Shap feature explanations, and automated preprocessing pipeline.",
+      "hash": "de0bf238773bde3267aa84a0d1020ed59ea0a02e3bc27c95320c5f932f7538f5",
+      "audioFile": "topic-loan-approval-features-de0bf23877.mp3"
+    },
+    {
+      "id": "topic-loan-approval-architecture",
+      "category": "knowledge",
+      "speechText": "Applicant data goes through an M L model, and Shap explains the lending decision.",
+      "hash": "795c58d784fe26e06fb93a8b2052ffbdea4b2c994e415d20cde1b9f5c197818a",
+      "audioFile": "topic-loan-approval-architecture-795c58d784.mp3"
+    },
+    {
+      "id": "topic-loan-approval-implementation",
+      "category": "knowledge",
+      "speechText": "Scikit-Learn and X G Boost score credit risk behind Fast A P I endpoints, while Shap computes per-prediction attributions for React.",
+      "hash": "40aee844254e3ead3d86563076e3dcd41dd87190c28d4ba87945f844696a9944",
+      "audioFile": "topic-loan-approval-implementation-40aee84425.mp3"
+    },
+    {
+      "id": "topic-loan-approval-problem",
+      "category": "knowledge",
+      "speechText": "Black-box credit models make it difficult for reviewers or applicants to see why a loan was approved or rejected.",
+      "hash": "761b2fa13d07fd8b80973dd6772cc919b2fcbce970f6f2406c0de1981d841619",
+      "audioFile": "topic-loan-approval-problem-761b2fa13d.mp3"
+    },
+    {
+      "id": "topic-loan-approval-results",
+      "category": "knowledge",
+      "speechText": "Implemented real-time risk scoring with Shap explanations and documented the study at I triple E I C P C S N twenty twenty-six.",
+      "hash": "a418277abead2a1aee95c05e6d0301b95413c5fd9b6ed5b454a5b613d1300785",
+      "audioFile": "topic-loan-approval-results-a418277abe.mp3"
+    },
+    {
+      "id": "topic-loan-approval-challenges",
+      "category": "knowledge",
+      "speechText": "Balancing predictive performance with clear feature-level interpretability across financial attributes.",
+      "hash": "8294da4fcf1fbbc13286f3dbf993395dfc5dc48d27642165c1fdf7b2f7ae4a95",
+      "audioFile": "topic-loan-approval-challenges-8294da4fcf.mp3"
+    },
+    {
+      "id": "topic-loan-approval-followup-1",
+      "category": "knowledge",
+      "speechText": "Built with Scikit-Learn, X G Boost, and Shap over Fast A P I, with the approach documented in an I triple E I C P C S N twenty twenty-six conference paper.",
+      "hash": "98f5a15bd89b9efb389a269e877a061ee73d12b601b553f9a37b424f0470e1dc",
+      "audioFile": "topic-loan-approval-followup-1-98f5a15bd8.mp3"
+    },
+    {
+      "id": "topic-loan-approval-followup-7",
+      "category": "knowledge",
+      "speechText": "It runs on X G Boost, Shap, Fast A P I, and React.",
+      "hash": "7e59dbc8bb46e74d1a95d9cf0b030f904eae17ef9a8ded18b304c9d7139626a4",
+      "audioFile": "topic-loan-approval-followup-7-7e59dbc8bb.mp3"
+    },
+    {
+      "id": "topic-loan-approval-followup-8",
+      "category": "knowledge",
+      "speechText": "That's the summary for Explainable A I Loan Approval System.",
+      "hash": "6914f389a9fa0d6cb9c1b11567521ed41c3e778a2993601bae5d5d011ab019b7",
+      "audioFile": "topic-loan-approval-followup-8-6914f389a9.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-summarize",
+      "category": "knowledge",
+      "speechText": "It runs tamper-resistant digital elections using Ethereum smart contracts, Hardhat tests, and a React Web3 client.",
+      "hash": "3f6698ecdf7c1f9c51926cd1b998bf0752f6ae417b5daf7635eb6328157d8bcc",
+      "audioFile": "topic-decentralized-voting-summarize-3f6698ecdf.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-technologies",
+      "category": "knowledge",
+      "speechText": "Decentralized Voting System uses Solidity, Hardhat, Web Three J S, and React.",
+      "hash": "2ea4cae3f8fd0335d3f86c01d5217d44a930e6d56f5538784ef6d22670029827",
+      "audioFile": "topic-decentralized-voting-technologies-2ea4cae3f8.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-features",
+      "category": "knowledge",
+      "speechText": "It supports role-based voter registration, immutable on-chain ballot storage, and automated smart-contract tallying.",
+      "hash": "aae0febb75e2ef8f35633bdf7c95ee19f13496596e38cecf48004e396dfa5561",
+      "audioFile": "topic-decentralized-voting-features-aae0febb75.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-architecture",
+      "category": "knowledge",
+      "speechText": "Voters connect a wallet, pass Solidity access checks, and record ballots immutably on Ethereum.",
+      "hash": "da8de2284cef1e2c7f1bd0b2e8635f0e5b5b48dacb70901c69a99be64f7be9ea",
+      "audioFile": "topic-decentralized-voting-architecture-da8de2284c.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-implementation",
+      "category": "knowledge",
+      "speechText": "Solidity contracts tested via Hardhat manage registration and vote tallying, connected to React through Web Three J S.",
+      "hash": "46e363e045ab89a9200051d80129c66b0590a295189738035fef42724534ac8d",
+      "audioFile": "topic-decentralized-voting-implementation-46e363e045.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-problem",
+      "category": "knowledge",
+      "speechText": "Centralized voting databases remain vulnerable to tampering, opaque counting, and single points of failure.",
+      "hash": "b72f174c3b4280b773d101410954ed5cdeb51fb7c6f1ee87973ee3da53595c98",
+      "audioFile": "topic-decentralized-voting-problem-b72f174c3b.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-results",
+      "category": "knowledge",
+      "speechText": "Tested end-to-end Ethereum vote casting and automated tallying in Hardhat.",
+      "hash": "62b09f014a2e37aba3af51ae9b51385bb0bcf86b0884cfe6c4465c06b8510d65",
+      "audioFile": "topic-decentralized-voting-results-62b09f014a.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-challenges",
+      "category": "knowledge",
+      "speechText": "No separate engineering challenges are listed for Decentralized Voting System.",
+      "hash": "751fc50e6d049ee6f59d7d5b9d18edfd47342149056148c761c1483edad89d50",
+      "audioFile": "topic-decentralized-voting-challenges-751fc50e6d.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-followup-1",
+      "category": "knowledge",
+      "speechText": "Instead of a central database, ballots and role-based voter rules execute transparently inside audited Solidity contracts on Ethereum.",
+      "hash": "8102175a06772b499b3e8e2929b263ef9740528a441a7d3b863330e3ef8ab182",
+      "audioFile": "topic-decentralized-voting-followup-1-8102175a06.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-followup-7",
+      "category": "knowledge",
+      "speechText": "It runs on Solidity, Hardhat, Web Three J S, and React.",
+      "hash": "d15413a45556cc6aad1ec25e23f12bc5f50dd5d0f902dcac65c3dff9d8da0bae",
+      "audioFile": "topic-decentralized-voting-followup-7-d15413a455.mp3"
+    },
+    {
+      "id": "topic-decentralized-voting-followup-8",
+      "category": "knowledge",
+      "speechText": "That's the summary for Decentralized Voting System.",
+      "hash": "0642089349774a817301d875477534b39189252885721c13d04fdf105cfe4d47",
+      "audioFile": "topic-decentralized-voting-followup-8-0642089349.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-summarize",
+      "category": "knowledge",
+      "speechText": "It analyzes Git commit history and code metrics with X G Boost to flag maintainability risks early.",
+      "hash": "ecb9fc7b62fa949c70b50e8753b2fe05671f0f96b6efc6c525a83a19f6c3f6fa",
+      "audioFile": "topic-technical-debt-predictor-summarize-ecb9fc7b62.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-technologies",
+      "category": "knowledge",
+      "speechText": "A I Technical Debt Predictor uses Python and X G Boost.",
+      "hash": "859f9716fd904d6a3c1b535b0058b8ed940efaed0e61df7e01acb0a1281de119",
+      "audioFile": "topic-technical-debt-predictor-technologie-859f9716fd.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-features",
+      "category": "knowledge",
+      "speechText": "It supports git history feature extraction and early maintainability hotspot detection.",
+      "hash": "853388e6c1e52ab0327aef1a37565af1db4609efd965d0adf13c598ce158a867",
+      "audioFile": "topic-technical-debt-predictor-features-853388e6c1.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-architecture",
+      "category": "knowledge",
+      "speechText": "Git commit history and structural metrics pass through Python feature extractors into X G Boost.",
+      "hash": "e6c403427fbd5da548dc4bf2620f742fedf35620e7996d5e5cc0b587bd2f6ec3",
+      "audioFile": "topic-technical-debt-predictor-architectur-e6c403427f.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-implementation",
+      "category": "knowledge",
+      "speechText": "A Python pipeline parses Git repository history and feeds structural code signals into an X G Boost classifier.",
+      "hash": "a44242dfa4689bcfeadd6ffe440bef2beafc8c336f0792c09c91cf69e986dbf8",
+      "audioFile": "topic-technical-debt-predictor-implementat-a44242dfa4.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-problem",
+      "category": "knowledge",
+      "speechText": "Teams often discover code maintainability decay only after bugs spike or delivery slows down.",
+      "hash": "25c5ba6256276e379ea8421201a0d8e122daa936fe8b7230cb681df690b9adb4",
+      "audioFile": "topic-technical-debt-predictor-problem-25c5ba6256.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-results",
+      "category": "knowledge",
+      "speechText": "No separate metrics are listed for A I Technical Debt Predictor.",
+      "hash": "ca9d1d4161bc3123a83da230e9038dcc788364a4a39b958e7016e0341e50a64b",
+      "audioFile": "topic-technical-debt-predictor-results-ca9d1d4161.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-challenges",
+      "category": "knowledge",
+      "speechText": "No separate engineering challenges are listed for A I Technical Debt Predictor.",
+      "hash": "9c5484fad596f3704d367d343921c9435941728b2ceb8d3a0e062ea81801c9c6",
+      "audioFile": "topic-technical-debt-predictor-challenges-9c5484fad5.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-followup-1",
+      "category": "knowledge",
+      "speechText": "It extracts longitudinal repository commit churn and complexity signals so teams can catch risky modules before velocity drops.",
+      "hash": "a644f3bdf67c58f354406db42c714d08c571b3359fcbe5ec85b388f35a2b6aa6",
+      "audioFile": "topic-technical-debt-predictor-followup-1-a644f3bdf6.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-followup-6",
+      "category": "knowledge",
+      "speechText": "It runs on Python and X G Boost.",
+      "hash": "64ac944cff8bc01abe367900b783c800782260e2ac2de1d164d4929298edd553",
+      "audioFile": "topic-technical-debt-predictor-followup-6-64ac944cff.mp3"
+    },
+    {
+      "id": "topic-technical-debt-predictor-followup-7",
+      "category": "knowledge",
+      "speechText": "That's the summary for A I Technical Debt Predictor.",
+      "hash": "8db1d6aeca5bc19946ba5a2e563a57068b3996eb6df4e8a80d60c817ff505ebf",
+      "audioFile": "topic-technical-debt-predictor-followup-7-8db1d6aeca.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-summarize",
+      "category": "knowledge",
+      "speechText": "It helps delivery partners find difficult addresses using voice guidance and shared location memory.",
+      "hash": "69610f38a30d22fc7efca8c5fabded0274221ce513c35783b16cdb1c8ceaba56",
+      "audioFile": "topic-voice-delivery-navigation-summarize-69610f38a3.mp3",
+      "preview": true
+    },
+    {
+      "id": "topic-voice-delivery-navigation-technologies",
+      "category": "knowledge",
+      "speechText": "Voice-First Delivery Navigation uses Next J S, Post G I S, MapLibre, and Wispr Flow.",
+      "hash": "04fbe2a9a0511148ad8a299806e8a8bc3363fc56b9ab034f3069eb5feac4f3a3",
+      "audioFile": "topic-voice-delivery-navigation-technologi-04fbe2a9a0.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-features",
+      "category": "knowledge",
+      "speechText": "It supports hands-free voice routing, shared Post G I S entrance memory, and final 100-metre cue guidance.",
+      "hash": "268cd4a7e068860e5070b0435f4e33f2ccee8ae7f24bf0a16d9e3bc15167a52a",
+      "audioFile": "topic-voice-delivery-navigation-features-268cd4a7e0.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-architecture",
+      "category": "knowledge",
+      "speechText": "DeliveryVoice checks saved Post G I S landmarks, guides the final one hundred metres by voice, and saves confirmed cues.",
+      "hash": "be2669e766b3b37ec994dc7928f1070b584ac837f6effcf70161df1a415bad8f",
+      "audioFile": "topic-voice-delivery-navigation-architectu-be2669e766.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-implementation",
+      "category": "knowledge",
+      "speechText": "Runs on Next J S, MapLibre, Wispr Flow voice N L U, and Post G I S, with experimental MediaPipe audio classification.",
+      "hash": "f8f4c7e396f2643e30997d4ea5d53d909704e5e6e6e108ab14ceb368b95817ab",
+      "audioFile": "topic-voice-delivery-navigation-implementa-f8f4c7e396.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-problem",
+      "category": "knowledge",
+      "speechText": "G P S pins often stop short in the final one hundred metres, forcing riders to hunt for gates or call customers repeatedly.",
+      "hash": "b158255d2f349be1d0e9808804d15c298a5a301692a46922372f9e80a24d9937",
+      "audioFile": "topic-voice-delivery-navigation-problem-b158255d2f.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-results",
+      "category": "knowledge",
+      "speechText": "Tested cross-rider Post G I S memory reuse in simulated deliveries; live field validation is still planned.",
+      "hash": "286f73c1914ba73f883eff3df3edb2a09184da0841b298c72f966fbd97ada907",
+      "audioFile": "topic-voice-delivery-navigation-results-286f73c191.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-challenges",
+      "category": "knowledge",
+      "speechText": "Enforcing parked safety guards before riders record cues and scoping landmarks accurately to each address.",
+      "hash": "3862b6edbcbc4904e56a2dec77f8a8a0ba5d0251c5ca6a33e74c651e9303601b",
+      "audioFile": "topic-voice-delivery-navigation-challenges-3862b6edbc.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-hackathon",
+      "category": "knowledge",
+      "speechText": "DeliveryVoice was built by Team Next Gen for the Scaler Wispr Flow India Runs on Voice hackathon.",
+      "hash": "a94b2a5b782a746edb81432c8ad54b18c7a1a7f52b79e3fc6079e3f93030c80f",
+      "audioFile": "topic-voice-delivery-navigation-hackathon-a94b2a5b78.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-simulation",
+      "category": "knowledge",
+      "speechText": "Delivery orders, G P S travel, and calls are simulated; voice N L U, Post G I S memory, and parked safety are live, while audio sensing is experimental.",
+      "hash": "26b94ad9450732b867b1bc07afe4c1c0b87303d23c96678ab28c3c01bc3763b9",
+      "audioFile": "topic-voice-delivery-navigation-simulation-26b94ad945.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-followup-1",
+      "category": "knowledge",
+      "speechText": "Built for a hackathon prototype, it pairs simulated delivery journeys with live multilingual guidance and Postgres Q L Post G I S address memory.",
+      "hash": "b44dde6d50dcc2e70bf4c7400d4d51da4c6c0b1d33ad089cd2b4218e0469f7bd",
+      "audioFile": "topic-voice-delivery-navigation-followup-1-b44dde6d50.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-followup-7",
+      "category": "knowledge",
+      "speechText": "It runs on Next J S, Post G I S, MapLibre, and Wispr Flow.",
+      "hash": "fb268b9cd00ef593a7b51e4aebbe069cb268206539c97e52300a6ce630417370",
+      "audioFile": "topic-voice-delivery-navigation-followup-7-fb268b9cd0.mp3"
+    },
+    {
+      "id": "topic-voice-delivery-navigation-followup-8",
+      "category": "knowledge",
+      "speechText": "That's the summary for Voice-First Delivery Navigation.",
+      "hash": "4ca67edf236a9b8983208f693ecfcc20c1061192e98fbd56f7b52ad4ba3c3445",
+      "audioFile": "topic-voice-delivery-navigation-followup-8-4ca67edf23.mp3"
+    },
+    {
+      "id": "topic-programming-languages-summarize",
+      "category": "knowledge",
+      "speechText": "For programming languages, he uses Java, Python, TypeScript, JavaScript, S Q L, Solidity.",
+      "hash": "9606b2791a7e1c2894ba1ba99d5e2777311390d48d38893f951301800c757e7e",
+      "audioFile": "topic-programming-languages-summarize-9606b2791a.mp3"
+    },
+    {
+      "id": "topic-programming-languages-technologies",
+      "category": "knowledge",
+      "speechText": "Programming Languages uses Java, Python, TypeScript, JavaScript, S Q L, and Solidity.",
+      "hash": "8611878034dce5d77ba46819479a141e2cdcdd108b5a83d00a674b64daaeb9b2",
+      "audioFile": "topic-programming-languages-technologies-8611878034.mp3"
+    },
+    {
+      "id": "topic-frontend-development-summarize",
+      "category": "knowledge",
+      "speechText": "For frontend development, he uses React, Next J S, H T M L, C S S, Tailwind C S S.",
+      "hash": "e5894dd9b107ea60d38db399e27eecfa6c62f6ff950d4f7f121b4072ae4db702",
+      "audioFile": "topic-frontend-development-summarize-e5894dd9b1.mp3"
+    },
+    {
+      "id": "topic-frontend-development-technologies",
+      "category": "knowledge",
+      "speechText": "Frontend Development uses React, Next J S, H T M L, C S S, and Tailwind C S S.",
+      "hash": "7c0a983d6094f4c41f08d1d633c586859e37627776f2050b3370e7fd86433456",
+      "audioFile": "topic-frontend-development-technologies-7c0a983d60.mp3"
+    },
+    {
+      "id": "topic-backend-development-summarize",
+      "category": "knowledge",
+      "speechText": "For backend development, he uses Node J S, REST A P I's, Fast A P I, Spring Boot.",
+      "hash": "b5c8b67c39441abcca45f0408c00800ab8139959a4a269bd8b2771a48a991f3e",
+      "audioFile": "topic-backend-development-summarize-b5c8b67c39.mp3"
+    },
+    {
+      "id": "topic-backend-development-technologies",
+      "category": "knowledge",
+      "speechText": "Backend Development uses Node J S, REST A P I's, Fast A P I, and Spring Boot.",
+      "hash": "842addbefda039083a7de03e697d2a95d204afe49592bd794f2ac876ca35d86d",
+      "audioFile": "topic-backend-development-technologies-842addbefd.mp3"
+    },
+    {
+      "id": "topic-databases-summarize",
+      "category": "knowledge",
+      "speechText": "For databases and data, he uses Postgres Q L, My S Q L, Redis, MongoDB.",
+      "hash": "7fe739286770fe00c1ad81e09f1b27a1436526e18fe6ba8ff5d23e58722200a6",
+      "audioFile": "topic-databases-summarize-7fe7392867.mp3"
+    },
+    {
+      "id": "topic-databases-technologies",
+      "category": "knowledge",
+      "speechText": "Databases and Data uses Postgres Q L, My S Q L, Redis, and MongoDB.",
+      "hash": "7c2d00e94bdc9aae3045b598156dce0959dc94543f4151b0997a1c8f057b6069",
+      "audioFile": "topic-databases-technologies-7c2d00e94b.mp3"
+    },
+    {
+      "id": "topic-ai-machine-learning-summarize",
+      "category": "knowledge",
+      "speechText": "For ai and machine learning, he uses Machine Learning, Explainable A I, Scikit-Learn.",
+      "hash": "3715e624bf875f4da491a9873da1ac2dfd5b4a8144d2d298953c51a42b224ba9",
+      "audioFile": "topic-ai-machine-learning-summarize-3715e624bf.mp3"
+    },
+    {
+      "id": "topic-ai-machine-learning-technologies",
+      "category": "knowledge",
+      "speechText": "A I and Machine Learning uses Machine Learning, Explainable A I, and Scikit-Learn.",
+      "hash": "cf6e4ae1c33a5b8907463bf1f70a2a3db52e695fb03b57bc8d6ce1ebcb9a0c99",
+      "audioFile": "topic-ai-machine-learning-technologies-cf6e4ae1c3.mp3"
+    },
+    {
+      "id": "topic-developer-tools-summarize",
+      "category": "knowledge",
+      "speechText": "For web3 and developer tools, he uses Blockchain Development, Git and GitHub, Docker.",
+      "hash": "b4a61c3ecf774817b04154b101eecc247251f4a48d21ede50781f0cd9b7487b2",
+      "audioFile": "topic-developer-tools-summarize-b4a61c3ecf.mp3"
+    },
+    {
+      "id": "topic-developer-tools-technologies",
+      "category": "knowledge",
+      "speechText": "Web3 and Developer Tools uses Blockchain Development, Git and GitHub, and Docker.",
+      "hash": "d6e764d8efad0bb749f0663f7d2fba9c6729996ff628ea08eab2251e92645b7e",
+      "audioFile": "topic-developer-tools-technologies-d6e764d8ef.mp3"
+    },
+    {
+      "id": "topic-internship-summarize",
+      "category": "knowledge",
+      "speechText": "He interned remotely at Innoknowex in early twenty twenty-six, building React UIs, Node J S A P I's, and Postgres Q L queries.",
+      "hash": "058744ae93d43789cf4ceae9cfa2d7e9c8bd69359fdab785b5715ab628f34a14",
+      "audioFile": "topic-internship-summarize-058744ae93.mp3"
+    },
+    {
+      "id": "topic-internship-technologies",
+      "category": "knowledge",
+      "speechText": "Web Development Intern involved React, Node J S, Express, REST A P I's, Postgres Q L, S Q L, and Git and GitHub.",
+      "hash": "86c2583937a95b6360c34f5278655012df69860d089e7452c3bde04c90324f85",
+      "audioFile": "topic-internship-technologies-86c2583937.mp3"
+    },
+    {
+      "id": "topic-internship-implementation",
+      "category": "knowledge",
+      "speechText": "He built responsive React views connected to Node J S and Express REST A P I's with tuned Postgres Q L queries.",
+      "hash": "0b47560b8c471f755262219938f4d3206696a325d988187655138a420cfbdce9",
+      "audioFile": "topic-internship-implementation-0b47560b8c.mp3"
+    },
+    {
+      "id": "topic-internship-results",
+      "category": "knowledge",
+      "speechText": "Improved database retrieval speed with tuned Postgres Q L queries and shipped features in Agile workflows.",
+      "hash": "2053a126219dc09512d2dde82edaf79bbeeba259cfee0a410ce52dc815146fdd",
+      "audioFile": "topic-internship-results-2053a12621.mp3"
+    },
+    {
+      "id": "topic-internship-followup-1",
+      "category": "knowledge",
+      "speechText": "From January to March twenty twenty-six, he built Express REST features, tuned S Q L retrieval latency, and contributed to pull-request reviews.",
+      "hash": "20d70782071e6a8b230cb2d01f395c0c8f06e47706bc8dc46e634b61c7300729",
+      "audioFile": "topic-internship-followup-1-20d7078207.mp3"
+    },
+    {
+      "id": "topic-internship-followup-4",
+      "category": "knowledge",
+      "speechText": "Tools include React, Node J S, Express, REST A P I's, Postgres Q L, S Q L, and Git and GitHub.",
+      "hash": "5c4348b390166a58b2c63a3a21c5b936a2f2bd46da7f51e59577d532fa57e06f",
+      "audioFile": "topic-internship-followup-4-5c4348b390.mp3"
+    },
+    {
+      "id": "topic-internship-followup-5",
+      "category": "knowledge",
+      "speechText": "That's the summary for Web Development Intern.",
+      "hash": "52a3a0bf95e8f06eb1b4e73a4d15bff9221aeeda30c28f80e3418abc20c5363f",
+      "audioFile": "topic-internship-followup-5-52a3a0bf95.mp3"
+    },
+    {
+      "id": "topic-ieee-publication-summarize",
+      "category": "knowledge",
+      "speechText": "He presented a peer-reviewed paper at I triple E I C P C S N twenty twenty-six documenting his Loan Approval System.",
+      "hash": "eab8625667a5c2049a62b59323c13a535522af54fd71d7f8902f5cdf9904dda5",
+      "audioFile": "topic-ieee-publication-summarize-eab8625667.mp3"
+    },
+    {
+      "id": "topic-ieee-publication-technologies",
+      "category": "knowledge",
+      "speechText": "Peer-Reviewed Research Paper and Presentation involved Python, Scikit-Learn, X G Boost, and Shap.",
+      "hash": "5c49369bed351c30b783e53e67118df851cef8363fe0431a2c18b9fa94a0306b",
+      "audioFile": "topic-ieee-publication-technologies-5c49369bed.mp3"
+    },
+    {
+      "id": "topic-ieee-publication-results",
+      "category": "knowledge",
+      "speechText": "Published at I triple E I C P C S N twenty twenty-six and awarded an I triple E Certificate of Presentation.",
+      "hash": "c1d88c76c4211cdbd498ad6afc786a39126af59400cebd9f55b70b2baeeaaecd",
+      "audioFile": "topic-ieee-publication-results-c1d88c76c4.mp3"
+    },
+    {
+      "id": "topic-ieee-publication-followup-1",
+      "category": "knowledge",
+      "speechText": "Separate from the software prototype, the conference paper details the credit-scoring pipeline and Shap interpretability method, earning a Certificate of Presentation.",
+      "hash": "3051a7b7e24fb64480fd328a5e15decabc02d0f48bd80c6192304e45d9a1ce5e",
+      "audioFile": "topic-ieee-publication-followup-1-3051a7b7e2.mp3"
+    },
+    {
+      "id": "topic-ieee-publication-followup-3",
+      "category": "knowledge",
+      "speechText": "Tools include Python, Scikit-Learn, X G Boost, and Shap.",
+      "hash": "874b7698113cc253e7fc0864e0d3619aa7d2f7d5e2cc161d7ae9035674d0517f",
+      "audioFile": "topic-ieee-publication-followup-3-874b769811.mp3"
+    },
+    {
+      "id": "topic-ieee-publication-followup-4",
+      "category": "knowledge",
+      "speechText": "That's the summary for Peer-Reviewed Research Paper and Presentation.",
+      "hash": "7b90d9fe3cdf07a281b421964c6377b551fdcdfc1b82e4c2fff2b9218d24cf0f",
+      "audioFile": "topic-ieee-publication-followup-4-7b90d9fe3c.mp3"
+    },
+    {
+      "id": "topic-btech-summarize",
+      "category": "knowledge",
+      "speechText": "He completed his B Tech in I T at Sona College of Technology in twenty twenty-six.",
+      "hash": "232775fba7eedf162be37ac7c97620d454a88043f691e86e660c4dd35f6c88f1",
+      "audioFile": "topic-btech-summarize-232775fba7.mp3",
+      "preview": true
+    },
+    {
+      "id": "topic-btech-technologies",
+      "category": "knowledge",
+      "speechText": "Bachelor of Technology, B Tech, in Information Technology uses Java, Python, TypeScript, S Q L, D S A, O O P, and D B M S.",
+      "hash": "c4b91d2be5c31841485d2c6e7bdd7e82077fd8570e8d51e081a9c542777526ec",
+      "audioFile": "topic-btech-technologies-c4b91d2be5.mp3"
+    },
+    {
+      "id": "topic-btech-results",
+      "category": "knowledge",
+      "speechText": "Graduated with First Class in May twenty twenty-six",
+      "hash": "6aa6181f3e93c4f474d901e2d82fea691775a103e34419c57ed247454dae86c0",
+      "audioFile": "topic-btech-results-6aa6181f3e.mp3"
+    },
+    {
+      "id": "topic-btech-followup-1",
+      "category": "knowledge",
+      "speechText": "Graduating with First Class, he studied algorithms, databases, software engineering, web development, and applied A I.",
+      "hash": "2cf40de69785c59560bab42ca085a64af9f38b8b919607a2d8f3c28b2ca576d9",
+      "audioFile": "topic-btech-followup-1-2cf40de697.mp3"
+    },
+    {
+      "id": "topic-btech-followup-3",
+      "category": "knowledge",
+      "speechText": "Tools include Java, Python, TypeScript, S Q L, D S A, O O P, and D B M S.",
+      "hash": "ff527581c6908c9e430172f6a697a75eaa07bed06618ea68b6c5f9c7dbbd99a7",
+      "audioFile": "topic-btech-followup-3-ff527581c6.mp3"
+    },
+    {
+      "id": "topic-btech-followup-4",
+      "category": "knowledge",
+      "speechText": "That's the summary for Bachelor of Technology, B Tech, in Information Technology.",
+      "hash": "b6b31c121422ea551012eaf8291663c5fb09fd0ccd1a75d2f7bd1fb778eb7359",
+      "audioFile": "topic-btech-followup-4-b6b31c1214.mp3"
+    },
+    {
+      "id": "topic-meta-certificate-summarize",
+      "category": "knowledge",
+      "speechText": "He earned Coursera's Meta Front-End Developer Certificate in October twenty twenty-six.",
+      "hash": "6a9d6e888a5e18f35d6e80ee507c12ecf713eb9013e1e55b8c7677bc0d7ca193",
+      "audioFile": "topic-meta-certificate-summarize-6a9d6e888a.mp3"
+    },
+    {
+      "id": "topic-meta-certificate-technologies",
+      "category": "knowledge",
+      "speechText": "Meta Front-End Developer Professional Certificate uses React, JavaScript, H T M L, C S S, and Git and GitHub.",
+      "hash": "b61b1d0053300f8e4b64cac2bec8b4b6c16c5418bf59a985825e226276f698e1",
+      "audioFile": "topic-meta-certificate-technologies-b61b1d0053.mp3"
+    },
+    {
+      "id": "topic-meta-certificate-followup-1",
+      "category": "knowledge",
+      "speechText": "The coursework covers React component design, responsive layouts, JavaScript, H T M L, C S S, and version control.",
+      "hash": "16683f4d0dbb2f6b7dc39c06e651d0dd62114838bffda32b63e6a0cc5e93ed35",
+      "audioFile": "topic-meta-certificate-followup-1-16683f4d0d.mp3"
+    },
+    {
+      "id": "topic-meta-certificate-followup-2",
+      "category": "knowledge",
+      "speechText": "Tools include React, JavaScript, H T M L, C S S, and Git and GitHub.",
+      "hash": "1f51253e5f1bd49ae1ac30070d76c40058ab21ce62e7308e70128df1bdcd3468",
+      "audioFile": "topic-meta-certificate-followup-2-1f51253e5f.mp3"
+    },
+    {
+      "id": "topic-meta-certificate-followup-3",
+      "category": "knowledge",
+      "speechText": "That's the summary for Meta Front-End Developer Professional Certificate.",
+      "hash": "56ebd737d2224b27538ca28347d8f6afeee3bd446304643df24fb3385962a4c8",
+      "audioFile": "topic-meta-certificate-followup-3-56ebd737d2.mp3"
+    },
+    {
+      "id": "topic-hackerrank-certificate-summarize",
+      "category": "knowledge",
+      "speechText": "He holds HackerRank's Intermediate Problem Solving certification.",
+      "hash": "94b66d3ac45940d17e98ae7aa392719e3f0175c9a33318e35842598d30084b62",
+      "audioFile": "topic-hackerrank-certificate-summarize-94b66d3ac4.mp3"
+    },
+    {
+      "id": "topic-hackerrank-certificate-results",
+      "category": "knowledge",
+      "speechText": "Verification ID: B27185333356",
+      "hash": "c1646a549aa1348f6c5ea97cb158125ec7e7f238533a43bcf34a3a7c75e7772d",
+      "audioFile": "topic-hackerrank-certificate-results-c1646a549a.mp3"
+    },
+    {
+      "id": "topic-hackerrank-certificate-followup-1",
+      "category": "knowledge",
+      "speechText": "Earned under credential ID B27185333356 for algorithmic problem-solving and data structures.",
+      "hash": "da7c589c4185594802970e2daa11d4e0f568b43bd3c40491cbd3764c068e1c73",
+      "audioFile": "topic-hackerrank-certificate-followup-1-da7c589c41.mp3"
+    },
+    {
+      "id": "topic-hackerrank-certificate-followup-3",
+      "category": "knowledge",
+      "speechText": "That's the summary for Problem Solving, Intermediate, Certification.",
+      "hash": "c7d1d6b8e29ec42d9c5483dbcdb9b51508122a661fa4b3a34478ed87caaefd10",
+      "audioFile": "topic-hackerrank-certificate-followup-3-c7d1d6b8e2.mp3"
+    },
+    {
+      "id": "topic-forage-simulation-summarize",
+      "category": "knowledge",
+      "speechText": "He completed Walmart's Forage Software Engineering job simulation.",
+      "hash": "32711cf77ae3deaaaf5aaee359f8c0c540367fd7b3004cb5514b6025a35f6b16",
+      "audioFile": "topic-forage-simulation-summarize-32711cf77a.mp3"
+    },
+    {
+      "id": "topic-forage-simulation-followup-1",
+      "category": "knowledge",
+      "speechText": "The program focused on data structures, system architecture, and relational database design.",
+      "hash": "8795865f2f3ff632df963ba3a44778e899f6adfda7d096ef0414a12de1e80162",
+      "audioFile": "topic-forage-simulation-followup-1-8795865f2f.mp3"
+    },
+    {
+      "id": "topic-forage-simulation-followup-2",
+      "category": "knowledge",
+      "speechText": "That's the summary for Advanced Software Engineering Job Simulation.",
+      "hash": "24de08c1bf40217628ead19ef1b8bbef2d0a268702e54a86e502cbdb0ed22b70",
+      "audioFile": "topic-forage-simulation-followup-2-24de08c1bf.mp3"
+    },
+    {
+      "id": "arch-loan-approval-overview",
+      "category": "architecture",
+      "speechText": "Here's how it works. Applicant data goes through an M L model, and Shap explains the lending decision.",
+      "hash": "b663ede97127730cfb0cd97786c5c204407ef7a18b4f5e17ac53394feb646b70",
+      "audioFile": "arch-loan-approval-overview-b663ede971.mp3",
+      "preview": true
+    },
+    {
+      "id": "arch-loan-approval-loan-applicant-ui-overview",
+      "category": "walkthrough",
+      "speechText": "Applicant Interface: Collects applicant details and presents transparent loan decisions.",
+      "hash": "2322dcacb356394db1918c197b40ce1010e256c061d07a8879d687d8e13742f9",
+      "audioFile": "arch-loan-approval-loan-applicant-ui-overv-2322dcacb3.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-applicant-ui-technologies",
+      "category": "architecture",
+      "speechText": "Applicant Interface runs on React.",
+      "hash": "00d752edae72c821689e6ce1bd52e00be3022bab348641927dfc32c47ac2eb37",
+      "audioFile": "arch-loan-approval-loan-applicant-ui-techn-00d752edae.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-applicant-ui-inputs",
+      "category": "architecture",
+      "speechText": "Applicant Interface starts the workflow with applicant profile parameters and eligibility request.",
+      "hash": "c19e8289cad07f15456e480a8cbd6460948980c5be3ff96210ab2c67470b359a",
+      "audioFile": "arch-loan-approval-loan-applicant-ui-input-c19e8289ca.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-applicant-ui-outputs",
+      "category": "architecture",
+      "speechText": "Applicant Interface passes structured application payload sent to Fast A P I; rendered eligibility decision and Shap breakdown to Backend and Data Processing.",
+      "hash": "21f0ed733afd0ac1ca548cc91b9a563a635eabee23eadfc1bc76b5a4fc7b28c0",
+      "audioFile": "arch-loan-approval-loan-applicant-ui-outpu-21f0ed733a.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-applicant-ui-why",
+      "category": "architecture",
+      "speechText": "Applicant Interface: Built with React to capture applicant financial parameters and present returned credit risk predictions alongside clear per-feature explanations.",
+      "hash": "e1531dce47eb57ce8a76d5f4325c356142f1e7eb76d8edacc870719a32dfbe76",
+      "audioFile": "arch-loan-approval-loan-applicant-ui-why-e1531dce47.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-backend-processing-overview",
+      "category": "walkthrough",
+      "speechText": "Backend and Data Processing: Handles Fast A P I requests and prepares clean features for evaluation.",
+      "hash": "04c93ab417f9ab48bf30b7b37744dd7485b5a7bd0c2ca5ea6587cc2dda34b09a",
+      "audioFile": "arch-loan-approval-loan-backend-processing-04c93ab417.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-backend-processing-technologies",
+      "category": "architecture",
+      "speechText": "Backend and Data Processing runs on Fast A P I and Python.",
+      "hash": "032949b65e1b33db974c6c74ddc52d496fb867927440ae4d7bafdd6ae96a2219",
+      "audioFile": "arch-loan-approval-loan-backend-processing-032949b65e.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-backend-processing-inputs",
+      "category": "architecture",
+      "speechText": "Backend and Data Processing receives applicant attributes submitted from the React U I from Applicant Interface.",
+      "hash": "96c70430ddd6ec2a90259b2e7fd568d79b50cc7cff7f7647f07af8dddd6f4112",
+      "audioFile": "arch-loan-approval-loan-backend-processing-96c70430dd.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-backend-processing-outputs",
+      "category": "architecture",
+      "speechText": "Backend and Data Processing passes normalized feature vector forwarded in parallel to M L prediction and Shap attribution to Machine Learning Prediction and Explainable A I.",
+      "hash": "804c348b7c0fd9d9360b544dc4f29cfb04dc115797d9440f75ae73693d77a847",
+      "audioFile": "arch-loan-approval-loan-backend-processing-804c348b7c.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-backend-processing-why",
+      "category": "architecture",
+      "speechText": "Backend and Data Processing: Exposes REST endpoints via Fast A P I to receive applicant records and execute automated Python preprocessing so input fields align with the trained classifier schema.",
+      "hash": "8c79ee0ab76ec67f63644dc9494d3172a7a06e7987cef14e4c8ad1e188e41b9c",
+      "audioFile": "arch-loan-approval-loan-backend-processing-8c79ee0ab7.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-ml-prediction-overview",
+      "category": "walkthrough",
+      "speechText": "Machine Learning Prediction: Scores credit risk and loan eligibility with Scikit-Learn and X G Boost.",
+      "hash": "acbdaadae14787169fb14ba43635d4154514efb7a5def020190102337b71a3bb",
+      "audioFile": "arch-loan-approval-loan-ml-prediction-over-acbdaadae1.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-ml-prediction-technologies",
+      "category": "architecture",
+      "speechText": "Machine Learning Prediction runs on Scikit-Learn, X G Boost, and Python.",
+      "hash": "07e1c0820d97e65af07df169a2c243541f6fc388202029ad0ec6fb77062c0e3d",
+      "audioFile": "arch-loan-approval-loan-ml-prediction-tech-07e1c0820d.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-ml-prediction-inputs",
+      "category": "architecture",
+      "speechText": "Machine Learning Prediction receives normalized applicant feature vector from Python processing from Backend and Data Processing.",
+      "hash": "e1979d409f196a3b95d3ad79dbdf2876abfcbeb3ec1efa3118a2348cadb01457",
+      "audioFile": "arch-loan-approval-loan-ml-prediction-inpu-e1979d409f.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-ml-prediction-outputs",
+      "category": "architecture",
+      "speechText": "Machine Learning Prediction passes predicted credit risk score and eligibility outcome to Transparent Loan Decision.",
+      "hash": "b31e697f48987a06f47b8ef7ed2f5aeeb48b707a7974138e113ebe0241d1bd20",
+      "audioFile": "arch-loan-approval-loan-ml-prediction-outp-b31e697f48.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-ml-prediction-why",
+      "category": "architecture",
+      "speechText": "Machine Learning Prediction: Evaluates normalized applicant feature vectors through trained Scikit-Learn and X G Boost classifiers to predict loan approval probability and risk tier.",
+      "hash": "acdab138e430b98906cca0561b264f8b4a6f38d06567db56956f48dbe428cd21",
+      "audioFile": "arch-loan-approval-loan-ml-prediction-why-acdab138e4.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-explainable-ai-overview",
+      "category": "walkthrough",
+      "speechText": "Explainable A I: Computes per-prediction Shap feature weights explaining each outcome.",
+      "hash": "381b9036c9de528146a0180272c978c2e10ee84b77b1a85231619d38cfec3ba3",
+      "audioFile": "arch-loan-approval-loan-explainable-ai-ove-381b9036c9.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-explainable-ai-technologies",
+      "category": "architecture",
+      "speechText": "Explainable A I runs on Shap and Python.",
+      "hash": "758a06af5e4a01f4c8f3a7a05b936b0cfe69e88a64b4bc54eb3713e142a66806",
+      "audioFile": "arch-loan-approval-loan-explainable-ai-tec-758a06af5e.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-explainable-ai-inputs",
+      "category": "architecture",
+      "speechText": "Explainable A I receives normalized applicant feature vector evaluated against trained model context from Backend and Data Processing.",
+      "hash": "2a417116bef0638e30bbe8976d6cfb95181063da9e3d049835da8a2772df1166",
+      "audioFile": "arch-loan-approval-loan-explainable-ai-inp-2a417116be.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-explainable-ai-outputs",
+      "category": "architecture",
+      "speechText": "Explainable A I passes per-prediction Shap feature attribution weights to Transparent Loan Decision.",
+      "hash": "aef7227168a6f9327f4a30823a43f75e1cb778f407c9c4b76d5c86a5bb0ee9f5",
+      "audioFile": "arch-loan-approval-loan-explainable-ai-out-aef7227168.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-explainable-ai-why",
+      "category": "architecture",
+      "speechText": "Explainable A I: Applies Shap attribution over the applicant feature vector and trained classifier context to quantify how individual factors push a loan decision positively or negatively.",
+      "hash": "3097700833485f95c13af0d3f67c4e1330a5c684276cc4f7ed98537cfa1b63a6",
+      "audioFile": "arch-loan-approval-loan-explainable-ai-why-3097700833.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-transparent-decision-overview",
+      "category": "walkthrough",
+      "speechText": "Transparent Loan Decision: Combines predicted risk and Shap explanations for auditable review.",
+      "hash": "1b9fa91eb1c1f1131afe1751ecfbcaa1d2a5656bdb437d6d92e8e41ddf005d37",
+      "audioFile": "arch-loan-approval-loan-transparent-decisi-1b9fa91eb1.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-transparent-decision-technologies",
+      "category": "architecture",
+      "speechText": "Transparent Loan Decision runs on Fast A P I, React, and Shap.",
+      "hash": "706300e80b24e5d8d2fb91d329c09cd6c048f7c3a629c2b2c0b4878935ea7c7b",
+      "audioFile": "arch-loan-approval-loan-transparent-decisi-706300e80b.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-transparent-decision-inputs",
+      "category": "architecture",
+      "speechText": "Transparent Loan Decision receives credit risk prediction from M L models and attribution weights from Shap from Machine Learning Prediction and Explainable A I.",
+      "hash": "44f29e50823f2a1f6fdcb12441fd7e25c94fc0149258f4a4b145524c27704f13",
+      "audioFile": "arch-loan-approval-loan-transparent-decisi-44f29e5082.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-transparent-decision-outputs",
+      "category": "architecture",
+      "speechText": "Transparent Loan Decision produces auditable eligibility recommendation and feature explanations in React.",
+      "hash": "cfff9fc8c24d44fad7e41b3468ef054c892316e54223050c37e008b815ea77d9",
+      "audioFile": "arch-loan-approval-loan-transparent-decisi-cfff9fc8c2.mp3"
+    },
+    {
+      "id": "arch-loan-approval-loan-transparent-decision-why",
+      "category": "architecture",
+      "speechText": "Transparent Loan Decision: Merges the classifier eligibility prediction with per-feature Shap weights into a unified response delivered through Fast A P I to the React client.",
+      "hash": "7f1b30c44601a9395e07d8ef264cc2650c85c93042f6f08766043428ebdfa4e8",
+      "audioFile": "arch-loan-approval-loan-transparent-decisi-7f1b30c446.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-overview",
+      "category": "architecture",
+      "speechText": "Here's how it works. Voters connect a wallet, pass Solidity checks, and record ballots on Ethereum.",
+      "hash": "f88543b25f95801a76d9ad7e9b3012e6b334bb711d06308e8f3dd160e0fd7bf1",
+      "audioFile": "arch-decentralized-voting-overview-f88543b25f.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-voter-ui-overview",
+      "category": "walkthrough",
+      "speechText": "Voter Interface: Renders ballot choices, wallet connection controls, and election counts.",
+      "hash": "ecfce954d347805cb0f3c2c29b62ff1e505f8f9ad2c7c684d0bbdf6590b406f8",
+      "audioFile": "arch-decentralized-voting-voting-voter-ui--ecfce954d3.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-voter-ui-technologies",
+      "category": "architecture",
+      "speechText": "Voter Interface runs on React and Tailwind C S S.",
+      "hash": "825abbab13a8bfe84892de9f321670d159bf1c3c0c228fde009a7250f69fb844",
+      "audioFile": "arch-decentralized-voting-voting-voter-ui--825abbab13.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-voter-ui-inputs",
+      "category": "architecture",
+      "speechText": "Voter Interface starts the workflow with participant ballot selection and election navigation.",
+      "hash": "2ad5d15ce5cf008bb66d2b50e9a702f46eedeb90144d987b3b49d18ebb59baf2",
+      "audioFile": "arch-decentralized-voting-voting-voter-ui--2ad5d15ce5.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-voter-ui-outputs",
+      "category": "architecture",
+      "speechText": "Voter Interface passes unsigned ballot intent routed to wallet interaction; rendered election results to Wallet and Identity Interaction.",
+      "hash": "912447fb7592bf02d158e96827a9689d57c4bee78bd3139c319b9a8819c5d85e",
+      "audioFile": "arch-decentralized-voting-voting-voter-ui--912447fb75.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-voter-ui-why",
+      "category": "architecture",
+      "speechText": "Voter Interface: Built with React and Tailwind C S S to present candidates, voter registration status, and real-time on-chain election results.",
+      "hash": "25be16c0672f335ba4571397a5d24ed80c5814e4b1f0f133b1a65a692a8d2076",
+      "audioFile": "arch-decentralized-voting-voting-voter-ui--25be16c067.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-wallet-interaction-overview",
+      "category": "walkthrough",
+      "speechText": "Wallet and Identity Interaction: Authenticates voters via blockchain wallets and signs contract calls.",
+      "hash": "27d4c1077dbad3658ad8df3aeeb60cedcb077af68b92be59ec94c2557a3113ba",
+      "audioFile": "arch-decentralized-voting-voting-wallet-in-27d4c1077d.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-wallet-interaction-technologies",
+      "category": "architecture",
+      "speechText": "Wallet and Identity Interaction runs on Web Three J S and Ethereum.",
+      "hash": "bf6671cb0f0f1697eda5f734da0b2222e8b2e5938f5c3dc47ad4c082ee3b5cd3",
+      "audioFile": "arch-decentralized-voting-voting-wallet-in-bf6671cb0f.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-wallet-interaction-inputs",
+      "category": "architecture",
+      "speechText": "Wallet and Identity Interaction receives voter U I actions and wallet signature confirmation from Voter Interface.",
+      "hash": "749e73c07f2c47ac4487910c6350e3b779fc9ab03fecc7b6ee6abac7fe0ac1ac",
+      "audioFile": "arch-decentralized-voting-voting-wallet-in-749e73c07f.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-wallet-interaction-outputs",
+      "category": "architecture",
+      "speechText": "Wallet and Identity Interaction passes signed Ethereum transactions and RPC state reads to Smart Contract Validation.",
+      "hash": "584aaf58729f996f51c742d2642cccae4e55a28e319ed6ad07ba9d12819e9545",
+      "audioFile": "arch-decentralized-voting-voting-wallet-in-584aaf5872.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-wallet-interaction-why",
+      "category": "architecture",
+      "speechText": "Wallet and Identity Interaction: Bridges the React client with Ethereum using Web Three J S for wallet-based identity verification, transaction signing, and contract state queries.",
+      "hash": "6dcabe2f358389dc6fef93f5db25f316d57bdd4cd4d0b86bb86b42f6e34cb417",
+      "audioFile": "arch-decentralized-voting-voting-wallet-in-6dcabe2f35.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-contract-validation-overview",
+      "category": "walkthrough",
+      "speechText": "Smart Contract Validation: Enforces role-based permissions and voter eligibility rules on-chain.",
+      "hash": "6a2abc438dbe00c84b15f07c491d18704c8f9c5815a89b519fe7d834e541f5f4",
+      "audioFile": "arch-decentralized-voting-voting-contract--6a2abc438d.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-contract-validation-technologies",
+      "category": "architecture",
+      "speechText": "Smart Contract Validation runs on Solidity and Ethereum.",
+      "hash": "6de5ef42c1227ab4598eed41e9c1b4c9544393b52a0a2e20f3171c83b89af5af",
+      "audioFile": "arch-decentralized-voting-voting-contract--6de5ef42c1.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-contract-validation-inputs",
+      "category": "architecture",
+      "speechText": "Smart Contract Validation receives signed wallet address and contract invocation from Web Three J S from Wallet and Identity Interaction.",
+      "hash": "494ae1a883c6ff25e2bef1c7cbf333970f387eb5df682eb865f8b3522c470484",
+      "audioFile": "arch-decentralized-voting-voting-contract--494ae1a883.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-contract-validation-outputs",
+      "category": "architecture",
+      "speechText": "Smart Contract Validation passes authorized ballot transaction approved for recording to Blockchain Vote Recording.",
+      "hash": "c979c1400e489ead0c862fa0a131dd007b522c836089605c4aa82836e930240a",
+      "audioFile": "arch-decentralized-voting-voting-contract--c979c1400e.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-contract-validation-why",
+      "category": "architecture",
+      "speechText": "Smart Contract Validation: Validates administrator permissions, registered voter eligibility, and single-vote constraints inside Solidity contract guards rather than a central backend.",
+      "hash": "a26a302f5b81d237e3117b15d3462f5140c249f06f09aa9f0d8fb3887ea11171",
+      "audioFile": "arch-decentralized-voting-voting-contract--a26a302f5b.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-blockchain-recording-overview",
+      "category": "walkthrough",
+      "speechText": "Blockchain Vote Recording: Commits verified ballots immutably into Ethereum smart-contract state.",
+      "hash": "4a580edcff448f7277ad1b1423704c3aeeeb4e626babeba0dc98d5b8b0976de3",
+      "audioFile": "arch-decentralized-voting-voting-blockchai-4a580edcff.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-blockchain-recording-technologies",
+      "category": "architecture",
+      "speechText": "Blockchain Vote Recording runs on Solidity, Ethereum, and Hardhat.",
+      "hash": "58a1ffc675c6c17514fe3b5227f2dc384d4686020709b8ee6b9cbec03ebe131c",
+      "audioFile": "arch-decentralized-voting-voting-blockchai-58a1ffc675.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-blockchain-recording-inputs",
+      "category": "architecture",
+      "speechText": "Blockchain Vote Recording receives validated voter selection from contract access checks from Smart Contract Validation.",
+      "hash": "f553a6e2caba010cefc29127e5ece25ef0263746a8d7491762932b0c93fc8032",
+      "audioFile": "arch-decentralized-voting-voting-blockchai-f553a6e2ca.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-blockchain-recording-outputs",
+      "category": "architecture",
+      "speechText": "Blockchain Vote Recording passes immutable on-chain ballot record on Ethereum to Election Results.",
+      "hash": "b0973dcbae8c592714677d77873fceb32108b8b7172f307741e312b9f689ddff",
+      "audioFile": "arch-decentralized-voting-voting-blockchai-b0973dcbae.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-blockchain-recording-why",
+      "category": "architecture",
+      "speechText": "Blockchain Vote Recording: Stores cast votes permanently on Ethereum without central intermediaries or modifiable databases, eliminating single points of tampering.",
+      "hash": "dd17fd5f0768a53c838c31a00ecf9c25817aa4b30bb4e93c0d7a841fd75261b4",
+      "audioFile": "arch-decentralized-voting-voting-blockchai-dd17fd5f07.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-election-results-overview",
+      "category": "walkthrough",
+      "speechText": "Election Results: Tallies recorded votes automatically on-chain for transparent audit.",
+      "hash": "d97aea245c181d00d4428da5afac985f7a3a7cb32bc23bcc3f274044db67eef9",
+      "audioFile": "arch-decentralized-voting-voting-election--d97aea245c.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-election-results-technologies",
+      "category": "architecture",
+      "speechText": "Election Results runs on Ethereum, Web Three J S, and React.",
+      "hash": "fe1388666b69b8bec1db1fdd2171fcd6873751bc1a3b63c8d1ea3f0285193323",
+      "audioFile": "arch-decentralized-voting-voting-election--fe1388666b.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-election-results-inputs",
+      "category": "architecture",
+      "speechText": "Election Results receives immutable ballot ledger stored in the Solidity contract from Blockchain Vote Recording.",
+      "hash": "0e4bab03c9677bfbb146f07fb617759b3e61d255e601657707b40cddc6a53075",
+      "audioFile": "arch-decentralized-voting-voting-election--0e4bab03c9.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-election-results-outputs",
+      "category": "architecture",
+      "speechText": "Election Results produces verified live election counts displayed in React.",
+      "hash": "98cc1e14b08ac81ed3457c7531c233cfe3e64d6a16c95b5734a87611c275c37f",
+      "audioFile": "arch-decentralized-voting-voting-election--98cc1e14b0.mp3"
+    },
+    {
+      "id": "arch-decentralized-voting-voting-election-results-why",
+      "category": "architecture",
+      "speechText": "Election Results: Computes verifiable candidate totals directly from immutable smart-contract state and exposes results back to the React interface via Web Three J S.",
+      "hash": "e0a828cd79770f0fe7cbed79bd89b80c04774a6426ccbd7d7a49cd825e4246d3",
+      "audioFile": "arch-decentralized-voting-voting-election--e0a828cd79.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-overview",
+      "category": "architecture",
+      "speechText": "Here's how it works. Git commits and code metrics pass through X G Boost to flag risky modules.",
+      "hash": "988e114735f6b247e2b0c2651287d81a043656e27bef707d7699df4e62f70ccc",
+      "audioFile": "arch-technical-debt-predictor-overview-988e114735.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-source-input-overview",
+      "category": "walkthrough",
+      "speechText": "Source Code Input: Supplies repository commit history and source module change logs.",
+      "hash": "536ef59049a41428af7e8d70af8af3d4cec9187fd66590545120bff1ce42cf4c",
+      "audioFile": "arch-technical-debt-predictor-debt-source--536ef59049.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-source-input-technologies",
+      "category": "architecture",
+      "speechText": "Source Code Input runs on Git Analytics.",
+      "hash": "114796e2ba173d698dfc35ed6fc373f424e8b5aa3c27a6d869f5a1f4fd52108f",
+      "audioFile": "arch-technical-debt-predictor-debt-source--114796e2ba.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-source-input-inputs",
+      "category": "architecture",
+      "speechText": "Source Code Input starts the workflow with git repository commit records and module change history.",
+      "hash": "bad9f12a19f40be98156a4751f66d40efbb16b8c9dcada68da7029b632dd6218",
+      "audioFile": "arch-technical-debt-predictor-debt-source--bad9f12a19.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-source-input-outputs",
+      "category": "architecture",
+      "speechText": "Source Code Input passes historical commit and file change feed for analysis to Code Analysis.",
+      "hash": "ec5d660db5677cb721b705889f5ed834ef3238a36fc11c74a978ea5af937f139",
+      "audioFile": "arch-technical-debt-predictor-debt-source--ec5d660db5.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-source-input-why",
+      "category": "architecture",
+      "speechText": "Source Code Input: Provides longitudinal version-control history and file evolution records from the target software repository.",
+      "hash": "b910c6c1f56f9035ea25bae1f837ef8afca4b752dfcb29505ee67947ab8b64fe",
+      "audioFile": "arch-technical-debt-predictor-debt-source--b910c6c1f5.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-code-analysis-overview",
+      "category": "walkthrough",
+      "speechText": "Code Analysis: Extracts Git analytics, code churn, and structural metrics in Python.",
+      "hash": "4fbd5c2e47190d270ed4d5fe925a5c769196a12fe8bb1ae4fcf29ba4e9572cb6",
+      "audioFile": "arch-technical-debt-predictor-debt-code-an-4fbd5c2e47.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-code-analysis-technologies",
+      "category": "architecture",
+      "speechText": "Code Analysis runs on Python and Git Analytics.",
+      "hash": "3f871642586eeee453e2eb052fdaecab34d4518c5e4c13b875f54cc024b19fc8",
+      "audioFile": "arch-technical-debt-predictor-debt-code-an-3f87164258.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-code-analysis-inputs",
+      "category": "architecture",
+      "speechText": "Code Analysis receives raw repository commit history and file diffs from Source Code Input.",
+      "hash": "1a017dcafb039093efa0215b4c307c276cfbd18443966670dd23418f3fcb22c6",
+      "audioFile": "arch-technical-debt-predictor-debt-code-an-1a017dcafb.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-code-analysis-outputs",
+      "category": "architecture",
+      "speechText": "Code Analysis passes structured module-level engineering metrics to Technical Debt Assessment.",
+      "hash": "fc8a0a155f497464fb714c7389433bea2b626eb18fcb1d71d46c0e4ae02488eb",
+      "audioFile": "arch-technical-debt-predictor-debt-code-an-fc8a0a155f.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-code-analysis-why",
+      "category": "architecture",
+      "speechText": "Code Analysis: Processes longitudinal repository history and code indicators in Python to build quantitative features reflecting module churn and maintainability trends.",
+      "hash": "60122ff00d883fa59959890a43bd772e319cb6bf993aa34c6bdde0f4da0e372d",
+      "audioFile": "arch-technical-debt-predictor-debt-code-an-60122ff00d.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-assessment-overview",
+      "category": "walkthrough",
+      "speechText": "Technical Debt Assessment: Scores software modules using an X G Boost maintainability classifier.",
+      "hash": "8e3c94edecf823b90aa09e278d2cd06d8304a7d91759d1f07625de9f0d9df182",
+      "audioFile": "arch-technical-debt-predictor-debt-assessm-8e3c94edec.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-assessment-technologies",
+      "category": "architecture",
+      "speechText": "Technical Debt Assessment runs on X G Boost and Python.",
+      "hash": "41a91a1666c0409355cbc9f4e97455448fa9e10de9e29cfd9ed68ee2ccaacd27",
+      "audioFile": "arch-technical-debt-predictor-debt-assessm-41a91a1666.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-assessment-inputs",
+      "category": "architecture",
+      "speechText": "Technical Debt Assessment receives module-level Git analytics features from code analysis from Code Analysis.",
+      "hash": "d870febbd1a3dcb1cf43b4c2c913f0149c79d33f6df136b866ad2efa05b77eee",
+      "audioFile": "arch-technical-debt-predictor-debt-assessm-d870febbd1.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-assessment-outputs",
+      "category": "architecture",
+      "speechText": "Technical Debt Assessment passes predicted technical debt risk scores per module to Maintainability Hotspots.",
+      "hash": "1ae8997374f80fc202cc3a67ebcf858e916de145de8e72b344299e857a5c3f6b",
+      "audioFile": "arch-technical-debt-predictor-debt-assessm-1ae8997374.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-assessment-why",
+      "category": "architecture",
+      "speechText": "Technical Debt Assessment: Evaluates extracted structural Git signals with a predictive X G Boost model to estimate which code modules are trending toward technical debt.",
+      "hash": "b8ad1430b2d7bcef08427a1bb2e3f25ee621ac9170999e1595c07a6b52903736",
+      "audioFile": "arch-technical-debt-predictor-debt-assessm-b8ad1430b2.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-risk-results-overview",
+      "category": "walkthrough",
+      "speechText": "Maintainability Hotspots: Highlights high-risk modules early before production velocity drops.",
+      "hash": "8ffa7abe88b4c1b454dc7f6c2e4304683b1f34598de73dd8cb4da83e40df5733",
+      "audioFile": "arch-technical-debt-predictor-debt-risk-re-8ffa7abe88.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-risk-results-technologies",
+      "category": "architecture",
+      "speechText": "Maintainability Hotspots runs on X G Boost and Git Analytics.",
+      "hash": "d279863683f37a84dd964a81d113e8660e6d9c52aeb4912a9519339f0f514d2a",
+      "audioFile": "arch-technical-debt-predictor-debt-risk-re-d279863683.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-risk-results-inputs",
+      "category": "architecture",
+      "speechText": "Maintainability Hotspots receives risk scores across analyzed repository modules from Technical Debt Assessment.",
+      "hash": "cf68e4627997c433362eb1a75eb4156f58f25f9a57358a03fdb5bab48d81716a",
+      "audioFile": "arch-technical-debt-predictor-debt-risk-re-cf68e46279.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-risk-results-outputs",
+      "category": "architecture",
+      "speechText": "Maintainability Hotspots produces flagged maintainability hotspots for developer review.",
+      "hash": "1e53f4dfcdbd2bfa57c1b96d10454d1654fbe27ac55d6df33efb8e9f33696481",
+      "audioFile": "arch-technical-debt-predictor-debt-risk-re-1e53f4dfcd.mp3"
+    },
+    {
+      "id": "arch-technical-debt-predictor-debt-risk-results-why",
+      "category": "architecture",
+      "speechText": "Maintainability Hotspots: Surfaces prioritized maintainability risk hotspots from model predictions so teams can inspect degrading modules before bugs or slowdowns compound.",
+      "hash": "656bd1dd37b452eafc4000bccf0c9fb9b7e48909ce37ed9999ae83352491e293",
+      "audioFile": "arch-technical-debt-predictor-debt-risk-re-656bd1dd37.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-overview",
+      "category": "architecture",
+      "speechText": "Here's how it works. DeliveryVoice checks saved Post G I S landmarks and guides riders over the final one hundred metres.",
+      "hash": "5cf73e888908eb444227354ef6e53106ada36585cfeb8fdf1fb8168a3743d5ab",
+      "audioFile": "arch-voice-delivery-navigation-overview-5cf73e8889.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-order-overview",
+      "category": "walkthrough",
+      "speechText": "Delivery Order: Initializes a simulated delivery order and normalizes its destination.",
+      "hash": "9b5ebd5391e292ef8d6f9bd31f80f52309b8ae137525a09750936924176822c3",
+      "audioFile": "arch-voice-delivery-navigation-delivery-or-9b5ebd5391.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-order-technologies",
+      "category": "architecture",
+      "speechText": "Delivery Order runs on Next J S and TypeScript.",
+      "hash": "f14e31e982068fc4de553e9b9a2027e11e7f893429ec601856fdaec9938a7b1a",
+      "audioFile": "arch-voice-delivery-navigation-delivery-or-f14e31e982.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-order-inputs",
+      "category": "architecture",
+      "speechText": "Delivery Order starts the workflow with simulated order selection and rider language preference.",
+      "hash": "fa2884e103add0c4731762ae4005c518010efd2420e11b2c74dda493e3846c0e",
+      "audioFile": "arch-voice-delivery-navigation-delivery-or-fa2884e103.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-order-outputs",
+      "category": "architecture",
+      "speechText": "Delivery Order passes scoped destination key and route corridor for memory lookup to Shared Location Intelligence.",
+      "hash": "0188eb02ca89d574bd1184ef0ee5fe339ed71b187056e8786f3bfb3433ae592f",
+      "audioFile": "arch-voice-delivery-navigation-delivery-or-0188eb02ca.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-order-why",
+      "category": "architecture",
+      "speechText": "Delivery Order: Starts the demonstration journey in the Next J S and TypeScript workspace using simulated order records, normalizing address text and shifted map pins to resolve the canonical destination scope.",
+      "hash": "8350d512a6fb22594d919e563dbf6ae36d7b1b6d25b44e0ed322e9efeb6766d8",
+      "audioFile": "arch-voice-delivery-navigation-delivery-or-8350d512a6.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-shared-intelligence-overview",
+      "category": "walkthrough",
+      "speechText": "Shared Location Intelligence: Retrieves saved landmarks and entrance notes scoped to the destination.",
+      "hash": "1bae5425650d02808ec8d97998d0b729abb64fc0f49e509673f60df4c043b09b",
+      "audioFile": "arch-voice-delivery-navigation-delivery-sh-1bae542565.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-shared-intelligence-technologies",
+      "category": "architecture",
+      "speechText": "Shared Location Intelligence runs on Postgres Q L, Post G I S, and Docker.",
+      "hash": "aab987d4219a0fa067531691f446f07bf8f8df00c763555ead9c77d679c1303e",
+      "audioFile": "arch-voice-delivery-navigation-delivery-sh-aab987d421.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-shared-intelligence-inputs",
+      "category": "architecture",
+      "speechText": "Shared Location Intelligence receives canonical destination key and route corridor context from Delivery Order and Location Memory Update.",
+      "hash": "1ca5a70efcf4ee87ac3cb6355f394ec18705d74dd205a74602629c5ccd8cebaf",
+      "audioFile": "arch-voice-delivery-navigation-delivery-sh-1ca5a70efc.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-shared-intelligence-outputs",
+      "category": "architecture",
+      "speechText": "Shared Location Intelligence passes saved landmarks, final turns, and address-scoped entrance cues to Voice-Guided Navigation.",
+      "hash": "b0964d7871550ddcf23938a9a728b76bce6f976228314e8bbbcb40c30a1f2734",
+      "audioFile": "arch-voice-delivery-navigation-delivery-sh-b0964d7871.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-shared-intelligence-why",
+      "category": "architecture",
+      "speechText": "Shared Location Intelligence: Queries shared Postgres Q L/Post G I S storage for previously recorded corridor landmarks, final turns, and address-specific entrance instructions.",
+      "hash": "d577a9e3f6b6b0ebca59d7f92a5a87b88699bbb52d992edffbe8c8c4337701ce",
+      "audioFile": "arch-voice-delivery-navigation-delivery-sh-d577a9e3f6.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-voice-navigation-overview",
+      "category": "walkthrough",
+      "speechText": "Voice-Guided Navigation: Delivers multilingual MapLibre routing and final 100-metre spoken cues.",
+      "hash": "9bffa59217bc4f9b5de58fc67c7b8c55e3764628685b32ba0438bc7316850777",
+      "audioFile": "arch-voice-delivery-navigation-delivery-vo-9bffa59217.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-voice-navigation-technologies",
+      "category": "architecture",
+      "speechText": "Voice-Guided Navigation runs on MapLibre, Wispr Flow, and Web Speech A P I.",
+      "hash": "0b0151ff0dfcb2b325e266d44bfb5250b4af7d6d4da95250f6f83e5ce64a31d8",
+      "audioFile": "arch-voice-delivery-navigation-delivery-vo-0b0151ff0d.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-voice-navigation-inputs",
+      "category": "architecture",
+      "speechText": "Voice-Guided Navigation receives mapLibre route state, spoken commands, and Post G I S entrance cues from Shared Location Intelligence.",
+      "hash": "9fa8c18b051b8727d69bc87fad3ad9aa52bb2e02b4c6c3fbb5e3fecec3f3a6e0",
+      "audioFile": "arch-voice-delivery-navigation-delivery-vo-9fa8c18b05.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-voice-navigation-outputs",
+      "category": "architecture",
+      "speechText": "Voice-Guided Navigation passes localized hands-free navigation and final-100-metre arrival cues to Delivery Confirmation.",
+      "hash": "5bf2660f6a86b77dfb475c904ab67db7e2f4b0634c8e20cf71956c92f92dfdfd",
+      "audioFile": "arch-voice-delivery-navigation-delivery-vo-5bf2660f6a.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-voice-navigation-why",
+      "category": "architecture",
+      "speechText": "Voice-Guided Navigation: Pairs MapLibre / OpenFreeMap route rendering with Wispr Flow dictation or browser Web Speech input and deterministic English, Tamil, and Hindi N L U to speak final-100-metre gate colours and turns near the destination.",
+      "hash": "46dd0e6910770ee6e0e2647a36ebec473969f1829dde6d8395c4a9cb9c04f1cd",
+      "audioFile": "arch-voice-delivery-navigation-delivery-vo-46dd0e6910.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-confirmation-overview",
+      "category": "walkthrough",
+      "speechText": "Delivery Confirmation: Verifies parked safety state and completes the simulated delivery.",
+      "hash": "dcac6846ba1e423ba027a0926bfde93f9223aead8c347ebd0c81498368b5de0c",
+      "audioFile": "arch-voice-delivery-navigation-delivery-co-dcac6846ba.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-confirmation-technologies",
+      "category": "architecture",
+      "speechText": "Delivery Confirmation runs on Next J S and TypeScript.",
+      "hash": "55441a5050ec4368205205a4f82d47c0716b824ed38e459f2f6be08e4c84fe84",
+      "audioFile": "arch-voice-delivery-navigation-delivery-co-55441a5050.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-confirmation-inputs",
+      "category": "architecture",
+      "speechText": "Delivery Confirmation receives simulated arrival near entrance and rider parked confirmation from Voice-Guided Navigation.",
+      "hash": "4ba344df51077911f485e1c32597f5afe7a378a451d50eab084f9b801000693e",
+      "audioFile": "arch-voice-delivery-navigation-delivery-co-4ba344df51.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-confirmation-outputs",
+      "category": "architecture",
+      "speechText": "Delivery Confirmation passes completed simulated delivery and unlocked observation session to Location Memory Update.",
+      "hash": "f246eb4fab4db4c74d4cea72ce983a14c460d670b88a729272086087cd0cc872",
+      "audioFile": "arch-voice-delivery-navigation-delivery-co-f246eb4fab.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-confirmation-why",
+      "category": "architecture",
+      "speechText": "Delivery Confirmation: Applies rider safety guards so detailed observation recording is unlocked only after confirming the rider is parked, then marks the simulated delivery completed and prompts confirmation.",
+      "hash": "70f6f8150263b62183e00fa9f4314d3bbaa19556480455aa95ebaa795b9a51ba",
+      "audioFile": "arch-voice-delivery-navigation-delivery-co-70f6f81502.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-memory-update-overview",
+      "category": "walkthrough",
+      "speechText": "Location Memory Update: Saves confirmed partner observations for future riders across languages.",
+      "hash": "93d74e63901289330dae5f566a18259b9cabf7e50f82d9f4fb7c22bfd77f17b2",
+      "audioFile": "arch-voice-delivery-navigation-delivery-me-93d74e6390.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-memory-update-technologies",
+      "category": "architecture",
+      "speechText": "Location Memory Update runs on Postgres Q L, Post G I S, and Wispr Flow.",
+      "hash": "461b76b713e2b0a193e6f34c9a9f31fe1cbf4b2b7391b955a7bb16c3f10e1a5b",
+      "audioFile": "arch-voice-delivery-navigation-delivery-me-461b76b713.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-memory-update-inputs",
+      "category": "architecture",
+      "speechText": "Location Memory Update receives confirmed Delivery Partner A observation after completed arrival from Delivery Confirmation.",
+      "hash": "5bdd5ad096b99eeac320674d4d697f4d99e1717d46f8dba4b78991b7ee58d76b",
+      "audioFile": "arch-voice-delivery-navigation-delivery-me-5bdd5ad096.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-memory-update-outputs",
+      "category": "architecture",
+      "speechText": "Location Memory Update passes updated Post G I S spatial memory reused by future delivery partners to Shared Location Intelligence.",
+      "hash": "47231e6f5f34515d7b74277b53d7781f1773f449e19749f7d0dabd4ed753dc85",
+      "audioFile": "arch-voice-delivery-navigation-delivery-me-47231e6f5f.mp3"
+    },
+    {
+      "id": "arch-voice-delivery-navigation-delivery-memory-update-why",
+      "category": "architecture",
+      "speechText": "Location Memory Update: Extracts spoken landmark and gate cues from Delivery Partner A via deterministic N L U, verifies explicit confirmation, persists them into Postgres Q L/Post G I S, and feeds them back so Delivery Partner B hears them in English, Tamil, or Hindi without calling customers.",
+      "hash": "aa6ec36e858ae4aa4faa34d03284d8550ac4787b79655a096fb5d428f955a1bf",
+      "audioFile": "arch-voice-delivery-navigation-delivery-me-aa6ec36e85.mp3"
+    },
+    {
+      "id": "sys-help",
+      "category": "system",
+      "speechText": "Ask about Moosthaba's projects, skills, or experience, or tell me where to navigate.",
+      "hash": "285eff42c9942880ea2cb93a7989d296a6f03c0e3c55674a7aefac8fa7648578",
+      "audioFile": "sys-help-285eff42c9.mp3"
+    },
+    {
+      "id": "sys-unknown",
+      "category": "system",
+      "speechText": "I don't have that on the portfolio. Ask about his projects, skills, or experience.",
+      "hash": "41999fa3c572e0bd9f653bc48e2eb11405816940cb4d4ac278bbc8090a94d9b7",
+      "audioFile": "sys-unknown-41999fa3c5.mp3"
+    },
+    {
+      "id": "sys-repeat-empty",
+      "category": "system",
+      "speechText": "Nothing has been asked yet.",
+      "hash": "301fff110e508c8d426a8c1a3b1555fbb12943bd566a89a92f8ce311088bde8c",
+      "audioFile": "sys-repeat-empty-301fff110e.mp3"
+    },
+    {
+      "id": "sys-followup-empty",
+      "category": "system",
+      "speechText": "What would you like to know, projects, skills, or experience?",
+      "hash": "24ec6a4c43f0629c13c570cff4f4251d9cd4425e3bbe3a698e74d3d691d4c7fe",
+      "audioFile": "sys-followup-empty-24ec6a4c43.mp3"
+    },
+    {
+      "id": "sys-tech-no-topic",
+      "category": "system",
+      "speechText": "Which project or area are you asking about?",
+      "hash": "902d19f1d0d5ab6fddb17d29f5ba113cfc3d9d0a22c9385d2b976d8b81c3ac90",
+      "audioFile": "sys-tech-no-topic-902d19f1d0.mp3"
+    },
+    {
+      "id": "sys-aspect-no-topic",
+      "category": "system",
+      "speechText": "Which project or experience should I explain?",
+      "hash": "84f0162be75711574e1413626fec746399ce54c6cf2abc985b9b51ef444c7cdf",
+      "audioFile": "sys-aspect-no-topic-84f0162be7.mp3"
+    },
+    {
+      "id": "sys-theme-dark",
+      "category": "system",
+      "speechText": "Switched to dark mode.",
+      "hash": "c90bf2f6d8f090f3c34d7b6c081d570e7d72988feaa52f280421fab1a4fbcb52",
+      "audioFile": "sys-theme-dark-c90bf2f6d8.mp3"
+    },
+    {
+      "id": "sys-theme-light",
+      "category": "system",
+      "speechText": "Switched to light mode.",
+      "hash": "f79adc8fbb21fa5965017b2ef93f7aee9c663c3c7ea04d9cac391324a1e438f8",
+      "audioFile": "sys-theme-light-f79adc8fbb.mp3"
+    },
+    {
+      "id": "sys-scroll-top",
+      "category": "system",
+      "speechText": "Back to the top.",
+      "hash": "66347ba9bedea9369aa1967404e77d442c3638e605000552dab134d5c189b88e",
+      "audioFile": "sys-scroll-top-66347ba9be.mp3"
+    },
+    {
+      "id": "sys-scroll-bottom",
+      "category": "system",
+      "speechText": "Scrolling to the bottom.",
+      "hash": "d78e67490c5bbcb7af3aa84839b85fc2499c66e8de837e013665502950290b26",
+      "audioFile": "sys-scroll-bottom-d78e67490c.mp3"
+    },
+    {
+      "id": "sys-scroll-down",
+      "category": "system",
+      "speechText": "Scrolling down.",
+      "hash": "9e55a09479439f44bbdebd7bb13293d6dacbb97cf50ac00071f4c600d2e8cd8c",
+      "audioFile": "sys-scroll-down-9e55a09479.mp3"
+    },
+    {
+      "id": "sys-scroll-up",
+      "category": "system",
+      "speechText": "Scrolling up.",
+      "hash": "7fcfc6b45de2f61e600e38447deb1adfd1ac8db49381b1c03f2dfa0fed78c7d7",
+      "audioFile": "sys-scroll-up-7fcfc6b45d.mp3"
+    },
+    {
+      "id": "sys-arch-closed",
+      "category": "system",
+      "speechText": "Closed the architecture view.",
+      "hash": "ccf407c22d59b4708b717c964d5664f9aebf70d878b7b8da6517c84efc8d34e7",
+      "audioFile": "sys-arch-closed-ccf407c22d.mp3"
+    },
+    {
+      "id": "sys-arch-none-open",
+      "category": "system",
+      "speechText": "No workflow is open.",
+      "hash": "6be4445ee0d1083acda25847215a2c9982d3f5559c83751f1b71e236863d80c3",
+      "audioFile": "sys-arch-none-open-6be4445ee0.mp3"
+    },
+    {
+      "id": "sys-arch-reset",
+      "category": "system",
+      "speechText": "Reset the diagram view.",
+      "hash": "e2c6320451292c6156afc995faf3cdd3aa320c025e81c1841e9d117ffc659234",
+      "audioFile": "sys-arch-reset-e2c6320451.mp3"
+    },
+    {
+      "id": "sys-arch-no-workflow",
+      "category": "system",
+      "speechText": "No workflow is open yet.",
+      "hash": "96d817cfa21613ec7da9cad88a94d78bbe79445b500ad259c7f13474727cd0b2",
+      "audioFile": "sys-arch-no-workflow-96d817cfa2.mp3"
+    },
+    {
+      "id": "sys-arch-final-stage",
+      "category": "system",
+      "speechText": "Already at the final stage.",
+      "hash": "ccc8531001364ebd2fb8a8be131cd184c602031962bc5606ef70e2ff69f4df4c",
+      "audioFile": "sys-arch-final-stage-ccc8531001.mp3"
+    },
+    {
+      "id": "sys-arch-first-stage",
+      "category": "system",
+      "speechText": "Already at the first stage.",
+      "hash": "1e6e335d36e59810a92c78d2b9e3c91bea6d67259a61f245ba56ea51b5dc5dbc",
+      "audioFile": "sys-arch-first-stage-1e6e335d36.mp3"
+    },
+    {
+      "id": "sys-arch-walkthrough-done",
+      "category": "system",
+      "speechText": "Walkthrough complete.",
+      "hash": "5e984243940e4fd629bd4a62373ff61fa1f0782d04c89ec1516adbb5e386caee",
+      "audioFile": "sys-arch-walkthrough-done-5e98424394.mp3"
+    },
+    {
+      "id": "sys-clarify-negation",
+      "category": "system",
+      "speechText": "It sounded like you wanted to skip that. What should I open or explain instead?",
+      "hash": "1c6440cdbdc5d8551e0550973dd3ca098c77ad44f8d241384b6132b131959e49",
+      "audioFile": "sys-clarify-negation-1c6440cdbd.mp3"
+    },
+    {
+      "id": "sys-clarify-compare",
+      "category": "system",
+      "speechText": "Which two projects or topics would you like to compare?",
+      "hash": "25e803747a732fa6627948b7d25dc5eab43a991b28862722215ad1ee50803a05",
+      "audioFile": "sys-clarify-compare-25e803747a.mp3"
+    },
+    {
+      "id": "sys-clarify-arch-project",
+      "category": "system",
+      "speechText": "Which project workflow should I open, Loan Approval, Voting, Debt Predictor, or DeliveryVoice?",
+      "hash": "12ae07199a3cbb9a79a5fdeddb9a4b90cb199948d79f0956dee3af40277ffda2",
+      "audioFile": "sys-clarify-arch-project-12ae07199a.mp3"
+    },
+    {
+      "id": "sys-clarify-project-compare",
+      "category": "system",
+      "speechText": "Please name two projects or topics to compare.",
+      "hash": "a5f97ba14ff0d612cfc277163b8c1de6076cb615d9c4cb015af34925caf0cfc3",
+      "audioFile": "sys-clarify-project-compare-a5f97ba14f.mp3"
+    },
+    {
+      "id": "compare-loan-vs-voting",
+      "category": "knowledge",
+      "speechText": "Explainable A I Loan Approval System: Applicant data goes through an X G Boost model, and Shap explains the lending decision behind Fast A P I and React. Decentralized Voting System: It runs tamper-resistant digital elections using Ethereum smart contracts, Hardhat tests, and a React Web3 client.",
+      "hash": "ee1e110c35148518c2b66d7867f935d1a2ab12660bce779c526d1134e076cf23",
+      "audioFile": "compare-loan-vs-voting-ee1e110c35.mp3"
+    }
+  ]
+}

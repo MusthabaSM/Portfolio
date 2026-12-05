@@ -28,8 +28,8 @@ export default function Education() {
     <section id="education" className="py-2 md:py-10 px-6 relative z-10 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-6 md:mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
-            Academic <span className="gradient-text">Journey</span>
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tight heading-primary">
+            Academic <span className="heading-accent">Journey</span>
           </h2>
           <p className="mt-4 text-slate-600 dark:text-slate-400">
             My educational background and learning path.
@@ -63,8 +63,6 @@ export default function Education() {
                 className="glass-card rounded-[2rem] p-8 md:p-10 floating-card group relative flex flex-col justify-center min-h-[300px]"
                 style={{ zIndex, transformStyle: "preserve-3d" }}
               >
-                <div className="mock-window-glow" />
-                
                 <div className="inline-flex items-center gap-2 mb-6">
                   <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
                   <span className="text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400">

@@ -6,7 +6,25 @@ import {
   type ExportFace,
   type ResolvedCardTheme,
 } from "@/lib/contact-card-data";
-import { generateQrMatrix } from "@/lib/qr-code";
+
+const CONTACT_QR_SRC = "/contact-qr.png";
+const PDF_QR_IMAGE_SIZE = 1152;
+let cachedQrImage: HTMLImageElement | null = null;
+
+async function loadContactQrImage(): Promise<HTMLImageElement> {
+  if (cachedQrImage && cachedQrImage.complete && cachedQrImage.naturalWidth > 0) {
+    return cachedQrImage;
+  }
+  const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+    const el = new window.Image();
+    el.decoding = "async";
+    el.onload = () => resolve(el);
+    el.onerror = () => reject(new Error("Failed to load contact QR image."));
+    el.src = CONTACT_QR_SRC;
+  });
+  cachedQrImage = img;
+  return img;
+}
 
 const PNG_CARD_WIDTH = 2400;
 const PNG_CARD_HEIGHT = Math.round(PNG_CARD_WIDTH / CARD_ASPECT_RATIO); // 1513 px
@@ -51,7 +69,6 @@ interface CardPalette {
   backStripBorder: string;
   tileBg: string;
   tileBorder: string;
-  qrFrameBorder: string;
 }
 
 const PALETTES: Record<ResolvedCardTheme, CardPalette> = {
@@ -93,7 +110,6 @@ const PALETTES: Record<ResolvedCardTheme, CardPalette> = {
     backStripBorder: "rgba(0, 0, 0, 0.11)",
     tileBg: "rgba(0, 0, 0, 0.045)",
     tileBorder: "rgba(0, 0, 0, 0.15)",
-    qrFrameBorder: "rgba(0, 0, 0, 0.16)",
   },
   black: {
     baseStops: [
@@ -133,7 +149,6 @@ const PALETTES: Record<ResolvedCardTheme, CardPalette> = {
     backStripBorder: "rgba(255, 255, 255, 0.12)",
     tileBg: "rgba(255, 255, 255, 0.055)",
     tileBorder: "rgba(255, 255, 255, 0.17)",
-    qrFrameBorder: "rgba(0, 0, 0, 0.2)",
   },
 };
 
@@ -542,7 +557,8 @@ function renderFrontCardToCanvas(
 function renderBackCardToCanvas(
   ctx: CanvasRenderingContext2D,
   palette: CardPalette,
-  fonts: { sans: string; mono: string }
+  fonts: { sans: string; mono: string },
+  qrImage: HTMLImageElement
 ): void {
   renderMetallicPlateToCanvas(ctx, palette, "back", CARD_RADIUS);
 
@@ -618,34 +634,17 @@ function renderBackCardToCanvas(
     startY + 2 * tileH + gap + 22
   );
 
-  // Right body: Crisp high-contrast QR module
-  const qr = generateQrMatrix(CONTACT_CARD_INFO.portfolioUrl);
+  // Right body: Crisp full-color QR module matching on-card image
   const qrBoxSize = 116;
   const qrX = 420;
   const qrY = 112;
-  traceRoundedRect(ctx, qrX, qrY, qrBoxSize, qrBoxSize, 12);
-  ctx.fillStyle = "#ffffff";
-  ctx.fill();
-  ctx.strokeStyle = palette.qrFrameBorder;
-  ctx.lineWidth = 1;
-  ctx.stroke();
-
-  const innerPad = 10;
-  const innerSize = qrBoxSize - innerPad * 2;
-  const modSize = innerSize / qr.size;
-  ctx.fillStyle = "#0a0a0a";
-  for (let r = 0; r < qr.size; r++) {
-    for (let c = 0; c < qr.size; c++) {
-      if (qr.modules[r][c]) {
-        ctx.fillRect(
-          qrX + innerPad + c * modSize,
-          qrY + innerPad + r * modSize,
-          modSize + 0.04,
-          modSize + 0.04
-        );
-      }
-    }
-  }
+  ctx.save();
+  traceRoundedRect(ctx, qrX, qrY, qrBoxSize, qrBoxSize, 8);
+  ctx.clip();
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(qrImage, qrX, qrY, qrBoxSize, qrBoxSize);
+  ctx.restore();
 
   ctx.font = `400 10px ${fonts.mono}`;
   ctx.fillStyle = palette.textMuted;
@@ -691,6 +690,9 @@ export async function exportContactCardPng(options: {
 
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
+  const needBack = options.face === "back" || isDual;
+  const qrImage = needBack ? await loadContactQrImage() : null;
+
   if (options.face === "front" || isDual) {
     ctx.save();
     ctx.scale(scale, scale);
@@ -698,11 +700,11 @@ export async function exportContactCardPng(options: {
     ctx.restore();
   }
 
-  if (options.face === "back" || isDual) {
+  if (needBack && qrImage) {
     ctx.save();
     ctx.translate(0, isDual ? PNG_CARD_HEIGHT + PNG_DUAL_GAP : 0);
     ctx.scale(scale, scale);
-    renderBackCardToCanvas(ctx, palette, fonts);
+    renderBackCardToCanvas(ctx, palette, fonts, qrImage);
     ctx.restore();
   }
 
@@ -754,6 +756,31 @@ function renderMetallicPlateJpegBytes(
     bytes: base64ToBytes(base64),
     width: PDF_PLATE_WIDTH,
     height: PDF_PLATE_HEIGHT,
+  };
+}
+
+function renderQrJpegBytes(
+  qrImage: HTMLImageElement
+): { bytes: Uint8Array; width: number; height: number } {
+  const canvas = document.createElement("canvas");
+  canvas.width = PDF_QR_IMAGE_SIZE;
+  canvas.height = PDF_QR_IMAGE_SIZE;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) {
+    throw new Error("Canvas 2D context unavailable for PDF QR image.");
+  }
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, PDF_QR_IMAGE_SIZE, PDF_QR_IMAGE_SIZE);
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(qrImage, 0, 0, PDF_QR_IMAGE_SIZE, PDF_QR_IMAGE_SIZE);
+
+  const dataUrl = canvas.toDataURL("image/jpeg", 0.96);
+  const base64 = dataUrl.split(",")[1] ?? "";
+  return {
+    bytes: base64ToBytes(base64),
+    width: PDF_QR_IMAGE_SIZE,
+    height: PDF_QR_IMAGE_SIZE,
   };
 }
 
@@ -1163,34 +1190,17 @@ function buildPdfCardOps(
       pushLink(tx, ty, tileW, tileH, tile.uri);
     });
 
-    // Crisp vector QR box + individual QR squares
-    const qr = generateQrMatrix(CONTACT_CARD_INFO.portfolioUrl);
+    // Full-bleed rounded clip + embedded /contact-qr.png image (quiet zone retained inside image)
     const qrBoxSize = 116;
     const qrX = 420;
     const qrY = 112;
     ops.push(
-      "1 1 1 rg",
-      pdfRoundedRectPath(qrX, qrY, qrBoxSize, qrBoxSize, 12),
-      "f",
-      pdfRgb(palette.qrFrameBorder, true),
-      "0.9 w",
-      pdfRoundedRectPath(qrX, qrY, qrBoxSize, qrBoxSize, 12),
-      "S"
+      "q",
+      pdfRoundedRectPath(qrX, qrY, qrBoxSize, qrBoxSize, 8),
+      "W n",
+      `${qrBoxSize.toFixed(2)} 0 0 ${(-qrBoxSize).toFixed(2)} ${qrX.toFixed(2)} ${(qrY + qrBoxSize).toFixed(2)} cm /ImQr Do`,
+      "Q"
     );
-
-    const innerPad = 10;
-    const innerSize = qrBoxSize - innerPad * 2;
-    const modSize = innerSize / qr.size;
-    ops.push("0.04 0.04 0.04 rg");
-    for (let r = 0; r < qr.size; r++) {
-      for (let c = 0; c < qr.size; c++) {
-        if (qr.modules[r][c]) {
-          ops.push(
-            `${(qrX + innerPad + c * modSize).toFixed(2)} ${(qrY + innerPad + r * modSize).toFixed(2)} ${(modSize + 0.02).toFixed(2)} ${(modSize + 0.02).toFixed(2)} re f`
-          );
-        }
-      }
-    }
 
     pushLink(qrX, qrY, qrBoxSize, qrBoxSize + 24, CONTACT_CARD_INFO.portfolioUrl);
 
@@ -1274,7 +1284,13 @@ export async function exportContactCardPdf(options: {
 
   const contentParts: string[] = [];
   const allLinks: PdfLinkRect[] = [];
-  const imageObjects: Array<{ name: "/ImFront" | "/ImBack"; width: number; height: number; bytes: Uint8Array }> = [];
+  const imageObjects: Array<{ name: "/ImFront" | "/ImBack" | "/ImQr"; width: number; height: number; bytes: Uint8Array }> = [];
+
+  if (options.face === "back" || options.face === "both") {
+    const qrImage = await loadContactQrImage();
+    const qrImg = renderQrJpegBytes(qrImage);
+    imageObjects.push({ name: "/ImQr", ...qrImg });
+  }
 
   if (options.face === "both") {
     const cardW = 424;

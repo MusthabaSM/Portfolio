@@ -1,9 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import {
   useCallback,
   useEffect,
-  useMemo,
   useRef,
   useState,
   type KeyboardEvent,
@@ -38,7 +38,6 @@ import { MdEmail } from "react-icons/md";
 import { useContactCard } from "@/lib/contact-card-context";
 import {
   CONTACT_CARD_INFO,
-  buildQrSvgPath,
   downloadVCardFile,
   type ExportFace,
   type ExportFormat,
@@ -200,8 +199,6 @@ export default function Contact() {
 
   const prefersReducedMotion = Boolean(useReducedMotion());
   const isInViewActive = useInViewActive(sectionRef, 0.1);
-
-  const qr = useMemo(() => buildQrSvgPath(PORTFOLIO_URL), []);
 
   // Hover tilt + manual drag orientation stay on separate transform layers
   const rawRotateX = useMotionValue(0);
@@ -991,17 +988,16 @@ export default function Contact() {
 
                   {/* Crisp High-Contrast QR Code Module */}
                   <div className="flex flex-col items-center gap-1.5 shrink-0">
-                    <div className="bg-white p-2 sm:p-2.5 rounded-xl border border-black/15 shadow-inner">
-                      <svg
-                        viewBox={`0 0 ${qr.size} ${qr.size}`}
-                        className="w-[74px] h-[74px] sm:w-[96px] sm:h-[96px] block"
-                        shapeRendering="crispEdges"
-                        role="img"
-                        aria-label="QR code linking to https://musthaba.tech"
-                      >
-                        <rect width={qr.size} height={qr.size} fill="#ffffff" />
-                        <path d={qr.pathData} fill="#0a0a0a" />
-                      </svg>
+                    <div className="w-[90px] h-[90px] sm:w-[116px] sm:h-[116px] rounded-lg overflow-hidden">
+                      <Image
+                        src="/contact-qr.png"
+                        alt="QR code linking to https://musthaba.tech"
+                        width={232}
+                        height={232}
+                        unoptimized
+                        draggable={false}
+                        className="w-full h-full aspect-square object-contain block select-none"
+                      />
                     </div>
                     <span className="font-mono text-[9px] sm:text-[10px] tracking-wider text-neutral-600 dark:text-neutral-400 titanium-engraved">
                       Scan · musthaba.tech
